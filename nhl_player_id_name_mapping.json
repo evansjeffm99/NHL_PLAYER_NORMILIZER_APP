@@ -1,0 +1,3947 @@
+[
+  {
+    "nhl_id": 8478421,
+    "full_name": "A.J. Greer",
+    "team": "FLA"
+  },
+  {
+    "nhl_id": 8477932,
+    "full_name": "Aaron Ekblad",
+    "team": "FLA"
+  },
+  {
+    "nhl_id": 8482691,
+    "full_name": "Aatu Raty",
+    "team": "VAN"
+  },
+  {
+    "nhl_id": 8480871,
+    "full_name": "Adam Boqvist",
+    "team": "NYI"
+  },
+  {
+    "nhl_id": 8481726,
+    "full_name": "Adam Edstrom",
+    "team": "NYR"
+  },
+  {
+    "nhl_id": 8477454,
+    "full_name": "Adam Erne",
+    "team": "DAL"
+  },
+  {
+    "nhl_id": 8484166,
+    "full_name": "Adam Fantilli",
+    "team": "CBJ"
+  },
+  {
+    "nhl_id": 8479323,
+    "full_name": "Adam Fox",
+    "team": "NYR"
+  },
+  {
+    "nhl_id": 8478874,
+    "full_name": "Adam Gaudette",
+    "team": "SJS"
+  },
+  {
+    "nhl_id": 8480874,
+    "full_name": "Adam Ginning",
+    "team": "PHI"
+  },
+  {
+    "nhl_id": 8474641,
+    "full_name": "Adam Henrique",
+    "team": "EDM"
+  },
+  {
+    "nhl_id": 8483609,
+    "full_name": "Adam Klapka",
+    "team": "CGY"
+  },
+  {
+    "nhl_id": 8476457,
+    "full_name": "Adam Larsson",
+    "team": "SEA"
+  },
+  {
+    "nhl_id": 8476917,
+    "full_name": "Adam Pelech",
+    "team": "NYI"
+  },
+  {
+    "nhl_id": 8482482,
+    "full_name": "Adam Wilsby",
+    "team": "NSH"
+  },
+  {
+    "nhl_id": 8478499,
+    "full_name": "Adin Hill",
+    "team": "VGK"
+  },
+  {
+    "nhl_id": 8477960,
+    "full_name": "Adrian Kempe",
+    "team": "LAK"
+  },
+  {
+    "nhl_id": 8481033,
+    "full_name": "Akira Schmid",
+    "team": "VGK"
+  },
+  {
+    "nhl_id": 8481607,
+    "full_name": "Albert Johansson",
+    "team": "DET"
+  },
+  {
+    "nhl_id": 8480831,
+    "full_name": "Alec Regula",
+    "team": "EDM"
+  },
+  {
+    "nhl_id": 8477493,
+    "full_name": "Aleksander Barkov",
+    "team": "FLA"
+  },
+  {
+    "nhl_id": 8482783,
+    "full_name": "Aleksei Kolosov",
+    "team": "PHI"
+  },
+  {
+    "nhl_id": 8479337,
+    "full_name": "Alex DeBrincat",
+    "team": "DET"
+  },
+  {
+    "nhl_id": 8480113,
+    "full_name": "Alex Iafallo",
+    "team": "WPG"
+  },
+  {
+    "nhl_id": 8473986,
+    "full_name": "Alex Killorn",
+    "team": "ANA"
+  },
+  {
+    "nhl_id": 8482155,
+    "full_name": "Alex Laferriere",
+    "team": "LAK"
+  },
+  {
+    "nhl_id": 8479312,
+    "full_name": "Alex Lyon",
+    "team": "BUF"
+  },
+  {
+    "nhl_id": 8477968,
+    "full_name": "Alex Nedeljkovic",
+    "team": "SJS"
+  },
+  {
+    "nhl_id": 8481618,
+    "full_name": "Alex Newhook",
+    "team": "MTL"
+  },
+  {
+    "nhl_id": 8471214,
+    "full_name": "Alex Ovechkin",
+    "team": "WSH"
+  },
+  {
+    "nhl_id": 8477949,
+    "full_name": "Alex Tuch",
+    "team": "BUF"
+  },
+  {
+    "nhl_id": 8481532,
+    "full_name": "Alex Turcotte",
+    "team": "LAK"
+  },
+  {
+    "nhl_id": 8481568,
+    "full_name": "Alex Vlasic",
+    "team": "CHI"
+  },
+  {
+    "nhl_id": 8482125,
+    "full_name": "Alexander Holtz",
+    "team": "VGK"
+  },
+  {
+    "nhl_id": 8477021,
+    "full_name": "Alexander Kerfoot",
+    "team": "UTA"
+  },
+  {
+    "nhl_id": 8482100,
+    "full_name": "Alexander Nikishin",
+    "team": "CAR"
+  },
+  {
+    "nhl_id": 8475755,
+    "full_name": "Alexander Petrovic",
+    "team": "DAL"
+  },
+  {
+    "nhl_id": 8481014,
+    "full_name": "Alexander Romanov",
+    "team": "NYI"
+  },
+  {
+    "nhl_id": 8477505,
+    "full_name": "Alexander Wennberg",
+    "team": "SJS"
+  },
+  {
+    "nhl_id": 8478851,
+    "full_name": "Alexandre Carrier",
+    "team": "MTL"
+  },
+  {
+    "nhl_id": 8480074,
+    "full_name": "Alexandre Texier",
+    "team": "STL"
+  },
+  {
+    "nhl_id": 8480281,
+    "full_name": "Alexey Toropchenko",
+    "team": "STL"
+  },
+  {
+    "nhl_id": 8482109,
+    "full_name": "Alexis Lafrenière",
+    "team": "NYR"
+  },
+  {
+    "nhl_id": 8481656,
+    "full_name": "Aliaksei Protas",
+    "team": "WSH"
+  },
+  {
+    "nhl_id": 8475314,
+    "full_name": "Anders Lee",
+    "team": "NYI"
+  },
+  {
+    "nhl_id": 8477444,
+    "full_name": "Andre Burakovsky",
+    "team": "CHI"
+  },
+  {
+    "nhl_id": 8483808,
+    "full_name": "Andrei Kuzmenko",
+    "team": "LAK"
+  },
+  {
+    "nhl_id": 8480830,
+    "full_name": "Andrei Svechnikov",
+    "team": "CAR"
+  },
+  {
+    "nhl_id": 8476883,
+    "full_name": "Andrei Vasilevskiy",
+    "team": "TBL"
+  },
+  {
+    "nhl_id": 8477429,
+    "full_name": "Andrew Copp",
+    "team": "DET"
+  },
+  {
+    "nhl_id": 8478233,
+    "full_name": "Andrew Mangiapane",
+    "team": "EDM"
+  },
+  {
+    "nhl_id": 8479369,
+    "full_name": "Andrew Peeke",
+    "team": "BOS"
+  },
+  {
+    "nhl_id": 8478463,
+    "full_name": "Anthony Beauvillier",
+    "team": "WSH"
+  },
+  {
+    "nhl_id": 8478519,
+    "full_name": "Anthony Cirelli",
+    "team": "TBL"
+  },
+  {
+    "nhl_id": 8477407,
+    "full_name": "Anthony Duclair",
+    "team": "NYI"
+  },
+  {
+    "nhl_id": 8477511,
+    "full_name": "Anthony Mantha",
+    "team": "PIT"
+  },
+  {
+    "nhl_id": 8476932,
+    "full_name": "Anthony Stolarz",
+    "team": "TOR"
+  },
+  {
+    "nhl_id": 8476341,
+    "full_name": "Anton Forsberg",
+    "team": "LAK"
+  },
+  {
+    "nhl_id": 8482113,
+    "full_name": "Anton Lundell",
+    "team": "FLA"
+  },
+  {
+    "nhl_id": 8471685,
+    "full_name": "Anze Kopitar",
+    "team": "LAK"
+  },
+  {
+    "nhl_id": 8482964,
+    "full_name": "Arber Xhekaj",
+    "team": "MTL"
+  },
+  {
+    "nhl_id": 8481721,
+    "full_name": "Arseny Gritsyuk",
+    "team": "NJD"
+  },
+  {
+    "nhl_id": 8483395,
+    "full_name": "Arshdeep Bains",
+    "team": "VAN"
+  },
+  {
+    "nhl_id": 8482245,
+    "full_name": "Artem Zub",
+    "team": "OTT"
+  },
+  {
+    "nhl_id": 8478550,
+    "full_name": "Artemi Panarin",
+    "team": "NYR"
+  },
+  {
+    "nhl_id": 8477476,
+    "full_name": "Artturi Lehkonen",
+    "team": "COL"
+  },
+  {
+    "nhl_id": 8481668,
+    "full_name": "Arturs Silovs",
+    "team": "PIT"
+  },
+  {
+    "nhl_id": 8484783,
+    "full_name": "Artyom Levshunov",
+    "team": "CHI"
+  },
+  {
+    "nhl_id": 8482821,
+    "full_name": "Arvid Soderblom",
+    "team": "CHI"
+  },
+  {
+    "nhl_id": 8475766,
+    "full_name": "Austin Watson",
+    "team": "DET"
+  },
+  {
+    "nhl_id": 8479318,
+    "full_name": "Auston Matthews",
+    "team": "TOR"
+  },
+  {
+    "nhl_id": 8484223,
+    "full_name": "Axel Sandin-Pellikka",
+    "team": "DET"
+  },
+  {
+    "nhl_id": 8476624,
+    "full_name": "Barclay Goodrow",
+    "team": "SJS"
+  },
+  {
+    "nhl_id": 8480849,
+    "full_name": "Barrett Hayton",
+    "team": "UTA"
+  },
+  {
+    "nhl_id": 8479359,
+    "full_name": "Beck Malenstyn",
+    "team": "BUF"
+  },
+  {
+    "nhl_id": 8484762,
+    "full_name": "Beckett Sennecke",
+    "team": "ANA"
+  },
+  {
+    "nhl_id": 8475279,
+    "full_name": "Ben Chiarot",
+    "team": "DET"
+  },
+  {
+    "nhl_id": 8477018,
+    "full_name": "Ben Hutton",
+    "team": "VGK"
+  },
+  {
+    "nhl_id": 8480259,
+    "full_name": "Ben Jones",
+    "team": "MIN"
+  },
+  {
+    "nhl_id": 8485414,
+    "full_name": "Ben Kindel",
+    "team": "PIT"
+  },
+  {
+    "nhl_id": 8483570,
+    "full_name": "Ben Meyers",
+    "team": "SEA"
+  },
+  {
+    "nhl_id": 8484800,
+    "full_name": "Berkly Catton",
+    "team": "SEA"
+  },
+  {
+    "nhl_id": 8476399,
+    "full_name": "Blake Coleman",
+    "team": "CGY"
+  },
+  {
+    "nhl_id": 8481481,
+    "full_name": "Blake Lizotte",
+    "team": "PIT"
+  },
+  {
+    "nhl_id": 8477500,
+    "full_name": "Bo Horvat",
+    "team": "NYI"
+  },
+  {
+    "nhl_id": 8481553,
+    "full_name": "Bobby Brink",
+    "team": "PHI"
+  },
+  {
+    "nhl_id": 8482259,
+    "full_name": "Bobby McMann",
+    "team": "TOR"
+  },
+  {
+    "nhl_id": 8476432,
+    "full_name": "Boone Jenner",
+    "team": "CBJ"
+  },
+  {
+    "nhl_id": 8481524,
+    "full_name": "Bowen Byram",
+    "team": "BUF"
+  },
+  {
+    "nhl_id": 8483471,
+    "full_name": "Brad Lambert",
+    "team": "WPG"
+  },
+  {
+    "nhl_id": 8473419,
+    "full_name": "Brad Marchand",
+    "team": "FLA"
+  },
+  {
+    "nhl_id": 8482073,
+    "full_name": "Braden Schneider",
+    "team": "NYR"
+  },
+  {
+    "nhl_id": 8484203,
+    "full_name": "Bradly Nadeau",
+    "team": "CAR"
+  },
+  {
+    "nhl_id": 8476869,
+    "full_name": "Brady Skjei",
+    "team": "NSH"
+  },
+  {
+    "nhl_id": 8480801,
+    "full_name": "Brady Tkachuk",
+    "team": "OTT"
+  },
+  {
+    "nhl_id": 8483548,
+    "full_name": "Brandon Bussi",
+    "team": "CAR"
+  },
+  {
+    "nhl_id": 8478443,
+    "full_name": "Brandon Carlo",
+    "team": "TOR"
+  },
+  {
+    "nhl_id": 8479520,
+    "full_name": "Brandon Duhaime",
+    "team": "WSH"
+  },
+  {
+    "nhl_id": 8479542,
+    "full_name": "Brandon Hagel",
+    "team": "TBL"
+  },
+  {
+    "nhl_id": 8477986,
+    "full_name": "Brandon Montour",
+    "team": "SEA"
+  },
+  {
+    "nhl_id": 8476438,
+    "full_name": "Brandon Saad",
+    "team": "VGK"
+  },
+  {
+    "nhl_id": 8479293,
+    "full_name": "Brandon Tanev",
+    "team": "UTA"
+  },
+  {
+    "nhl_id": 8482730,
+    "full_name": "Brandt Clarke",
+    "team": "LAK"
+  },
+  {
+    "nhl_id": 8475188,
+    "full_name": "Brayden McNabb",
+    "team": "VGK"
+  },
+  {
+    "nhl_id": 8481167,
+    "full_name": "Brayden Pachal",
+    "team": "CGY"
+  },
+  {
+    "nhl_id": 8478010,
+    "full_name": "Brayden Point",
+    "team": "TBL"
+  },
+  {
+    "nhl_id": 8475170,
+    "full_name": "Brayden Schenn",
+    "team": "STL"
+  },
+  {
+    "nhl_id": 8475848,
+    "full_name": "Brendan Gallagher",
+    "team": "MTL"
+  },
+  {
+    "nhl_id": 8475455,
+    "full_name": "Brenden Dillon",
+    "team": "NJD"
+  },
+  {
+    "nhl_id": 8470613,
+    "full_name": "Brent Burns",
+    "team": "COL"
+  },
+  {
+    "nhl_id": 8479353,
+    "full_name": "Brett Howden",
+    "team": "VGK"
+  },
+  {
+    "nhl_id": 8476967,
+    "full_name": "Brett Kulak",
+    "team": "EDM"
+  },
+  {
+    "nhl_id": 8477488,
+    "full_name": "Brett Pesce",
+    "team": "NJD"
+  },
+  {
+    "nhl_id": 8475208,
+    "full_name": "Brian Dumoulin",
+    "team": "LAK"
+  },
+  {
+    "nhl_id": 8483531,
+    "full_name": "Brian Halonen",
+    "team": "NJD"
+  },
+  {
+    "nhl_id": 8478444,
+    "full_name": "Brock Boeser",
+    "team": "VAN"
+  },
+  {
+    "nhl_id": 8482122,
+    "full_name": "Brock Faber",
+    "team": "MIN"
+  },
+  {
+    "nhl_id": 8475754,
+    "full_name": "Brock Nelson",
+    "team": "COL"
+  },
+  {
+    "nhl_id": 8475810,
+    "full_name": "Bryan Rust",
+    "team": "PIT"
+  },
+  {
+    "nhl_id": 8479985,
+    "full_name": "Cale Fleury",
+    "team": "SEA"
+  },
+  {
+    "nhl_id": 8480069,
+    "full_name": "Cale Makar",
+    "team": "COL"
+  },
+  {
+    "nhl_id": 8478452,
+    "full_name": "Caleb Jones",
+    "team": "PIT"
+  },
+  {
+    "nhl_id": 8475714,
+    "full_name": "Calle Jarnkrok",
+    "team": "TOR"
+  },
+  {
+    "nhl_id": 8484221,
+    "full_name": "Calum Ritchie",
+    "team": "NYI"
+  },
+  {
+    "nhl_id": 8475717,
+    "full_name": "Calvin Pickard",
+    "team": "EDM"
+  },
+  {
+    "nhl_id": 8475764,
+    "full_name": "Cam Fowler",
+    "team": "STL"
+  },
+  {
+    "nhl_id": 8475660,
+    "full_name": "Cam Talbot",
+    "team": "DET"
+  },
+  {
+    "nhl_id": 8481546,
+    "full_name": "Cam York",
+    "team": "PHI"
+  },
+  {
+    "nhl_id": 8482761,
+    "full_name": "Carl Lindbom",
+    "team": "VGK"
+  },
+  {
+    "nhl_id": 8477369,
+    "full_name": "Carson Soucy",
+    "team": "NYR"
+  },
+  {
+    "nhl_id": 8477409,
+    "full_name": "Carter Verhaeghe",
+    "team": "FLA"
+  },
+  {
+    "nhl_id": 8475231,
+    "full_name": "Casey Cizikas",
+    "team": "NYI"
+  },
+  {
+    "nhl_id": 8479193,
+    "full_name": "Casey DeSmith",
+    "team": "DAL"
+  },
+  {
+    "nhl_id": 8479999,
+    "full_name": "Casey Mittelstadt",
+    "team": "BOS"
+  },
+  {
+    "nhl_id": 8480051,
+    "full_name": "Cayden Primeau",
+    "team": "TOR"
+  },
+  {
+    "nhl_id": 8476905,
+    "full_name": "Chandler Stephenson",
+    "team": "SEA"
+  },
+  {
+    "nhl_id": 8480426,
+    "full_name": "Charle-Edouard D'Astous",
+    "team": "TBL"
+  },
+  {
+    "nhl_id": 8484428,
+    "full_name": "Charles Alexis Legault",
+    "team": "CAR"
+  },
+  {
+    "nhl_id": 8475745,
+    "full_name": "Charlie Coyle",
+    "team": "CBJ"
+  },
+  {
+    "nhl_id": 8479292,
+    "full_name": "Charlie Lindgren",
+    "team": "WSH"
+  },
+  {
+    "nhl_id": 8479325,
+    "full_name": "Charlie McAvoy",
+    "team": "BOS"
+  },
+  {
+    "nhl_id": 8475184,
+    "full_name": "Chris Kreider",
+    "team": "ANA"
+  },
+  {
+    "nhl_id": 8475690,
+    "full_name": "Chris Tanev",
+    "team": "TOR"
+  },
+  {
+    "nhl_id": 8477989,
+    "full_name": "Christian Dvorak",
+    "team": "PHI"
+  },
+  {
+    "nhl_id": 8473512,
+    "full_name": "Claude Giroux",
+    "team": "OTT"
+  },
+  {
+    "nhl_id": 8479343,
+    "full_name": "Clayton Keller",
+    "team": "UTA"
+  },
+  {
+    "nhl_id": 8476879,
+    "full_name": "Cody Ceci",
+    "team": "LAK"
+  },
+  {
+    "nhl_id": 8479996,
+    "full_name": "Cody Glass",
+    "team": "NJD"
+  },
+  {
+    "nhl_id": 8481540,
+    "full_name": "Cole Caufield",
+    "team": "MTL"
+  },
+  {
+    "nhl_id": 8481043,
+    "full_name": "Cole Koepke",
+    "team": "WPG"
+  },
+  {
+    "nhl_id": 8482149,
+    "full_name": "Cole Perfetti",
+    "team": "WPG"
+  },
+  {
+    "nhl_id": 8481133,
+    "full_name": "Cole Reinhardt",
+    "team": "VGK"
+  },
+  {
+    "nhl_id": 8481655,
+    "full_name": "Cole Schwindt",
+    "team": "FLA"
+  },
+  {
+    "nhl_id": 8482705,
+    "full_name": "Cole Sillinger",
+    "team": "CBJ"
+  },
+  {
+    "nhl_id": 8482062,
+    "full_name": "Cole Smith",
+    "team": "NSH"
+  },
+  {
+    "nhl_id": 8476278,
+    "full_name": "Colin Blackwell",
+    "team": "DAL"
+  },
+  {
+    "nhl_id": 8476525,
+    "full_name": "Colin Miller",
+    "team": "WPG"
+  },
+  {
+    "nhl_id": 8484911,
+    "full_name": "Collin Graf",
+    "team": "SJS"
+  },
+  {
+    "nhl_id": 8481551,
+    "full_name": "Colten Ellis",
+    "team": "BUF"
+  },
+  {
+    "nhl_id": 8482703,
+    "full_name": "Colton Dach",
+    "team": "CHI"
+  },
+  {
+    "nhl_id": 8476892,
+    "full_name": "Colton Parayko",
+    "team": "STL"
+  },
+  {
+    "nhl_id": 8476925,
+    "full_name": "Colton Sissons",
+    "team": "VGK"
+  },
+  {
+    "nhl_id": 8484144,
+    "full_name": "Connor Bedard",
+    "team": "CHI"
+  },
+  {
+    "nhl_id": 8477015,
+    "full_name": "Connor Brown",
+    "team": "NJD"
+  },
+  {
+    "nhl_id": 8477365,
+    "full_name": "Connor Clifton",
+    "team": "PIT"
+  },
+  {
+    "nhl_id": 8480980,
+    "full_name": "Connor Dewar",
+    "team": "PIT"
+  },
+  {
+    "nhl_id": 8476945,
+    "full_name": "Connor Hellebuyck",
+    "team": "WPG"
+  },
+  {
+    "nhl_id": 8478402,
+    "full_name": "Connor McDavid",
+    "team": "EDM"
+  },
+  {
+    "nhl_id": 8481580,
+    "full_name": "Connor McMichael",
+    "team": "WSH"
+  },
+  {
+    "nhl_id": 8476473,
+    "full_name": "Connor Murphy",
+    "team": "CHI"
+  },
+  {
+    "nhl_id": 8482074,
+    "full_name": "Connor Zary",
+    "team": "CGY"
+  },
+  {
+    "nhl_id": 8478856,
+    "full_name": "Conor Garland",
+    "team": "VAN"
+  },
+  {
+    "nhl_id": 8477839,
+    "full_name": "Conor Sheary",
+    "team": "NYR"
+  },
+  {
+    "nhl_id": 8479982,
+    "full_name": "Conor Timmins",
+    "team": "BUF"
+  },
+  {
+    "nhl_id": 8470621,
+    "full_name": "Corey Perry",
+    "team": "LAK"
+  },
+  {
+    "nhl_id": 8480876,
+    "full_name": "Curtis Douglas",
+    "team": "TBL"
+  },
+  {
+    "nhl_id": 8477508,
+    "full_name": "Curtis Lazar",
+    "team": "EDM"
+  },
+  {
+    "nhl_id": 8483445,
+    "full_name": "Cutter Gauthier",
+    "team": "ANA"
+  },
+  {
+    "nhl_id": 8482094,
+    "full_name": "Daemon Hunt",
+    "team": "MIN"
+  },
+  {
+    "nhl_id": 8478057,
+    "full_name": "Dakota Joshua",
+    "team": "TOR"
+  },
+  {
+    "nhl_id": 8477541,
+    "full_name": "Dakota Mermis",
+    "team": "TOR"
+  },
+  {
+    "nhl_id": 8484164,
+    "full_name": "Dalibor Dvorsky",
+    "team": "STL"
+  },
+  {
+    "nhl_id": 8476923,
+    "full_name": "Damon Severson",
+    "team": "CBJ"
+  },
+  {
+    "nhl_id": 8478435,
+    "full_name": "Dan Vladar",
+    "team": "PHI"
+  },
+  {
+    "nhl_id": 8480193,
+    "full_name": "Daniil Tarasov",
+    "team": "FLA"
+  },
+  {
+    "nhl_id": 8483525,
+    "full_name": "Danila Yurov",
+    "team": "MIN"
+  },
+  {
+    "nhl_id": 8479371,
+    "full_name": "Dante Fabbro",
+    "team": "CBJ"
+  },
+  {
+    "nhl_id": 8475311,
+    "full_name": "Darcy Kuemper",
+    "team": "LAK"
+  },
+  {
+    "nhl_id": 8477498,
+    "full_name": "Darnell Nurse",
+    "team": "EDM"
+  },
+  {
+    "nhl_id": 8478178,
+    "full_name": "Darren Raddysh",
+    "team": "TBL"
+  },
+  {
+    "nhl_id": 8483460,
+    "full_name": "David Jiricek",
+    "team": "MIN"
+  },
+  {
+    "nhl_id": 8477956,
+    "full_name": "David Pastrnak",
+    "team": "BOS"
+  },
+  {
+    "nhl_id": 8474102,
+    "full_name": "David Perron",
+    "team": "OTT"
+  },
+  {
+    "nhl_id": 8479496,
+    "full_name": "David Rittich",
+    "team": "NYI"
+  },
+  {
+    "nhl_id": 8485493,
+    "full_name": "David Tomasek",
+    "team": "EDM"
+  },
+  {
+    "nhl_id": 8482110,
+    "full_name": "Dawson Mercer",
+    "team": "NJD"
+  },
+  {
+    "nhl_id": 8480990,
+    "full_name": "Declan Chisholm",
+    "team": "WSH"
+  },
+  {
+    "nhl_id": 8479395,
+    "full_name": "Dennis Cholowski",
+    "team": "NJD"
+  },
+  {
+    "nhl_id": 8483485,
+    "full_name": "Denton Mateychuk",
+    "team": "CBJ"
+  },
+  {
+    "nhl_id": 8475762,
+    "full_name": "Derek Forbort",
+    "team": "VAN"
+  },
+  {
+    "nhl_id": 8482445,
+    "full_name": "Devin Cooley",
+    "team": "CGY"
+  },
+  {
+    "nhl_id": 8478038,
+    "full_name": "Devon Toews",
+    "team": "COL"
+  },
+  {
+    "nhl_id": 8484386,
+    "full_name": "Dmitri Simashev",
+    "team": "UTA"
+  },
+  {
+    "nhl_id": 8481716,
+    "full_name": "Dmitri Voronkov",
+    "team": "CBJ"
+  },
+  {
+    "nhl_id": 8475179,
+    "full_name": "Dmitry Kulikov",
+    "team": "FLA"
+  },
+  {
+    "nhl_id": 8475200,
+    "full_name": "Dmitry Orlov",
+    "team": "SJS"
+  },
+  {
+    "nhl_id": 8481562,
+    "full_name": "Domenick Fensore",
+    "team": "CAR"
+  },
+  {
+    "nhl_id": 8483752,
+    "full_name": "Dominic James",
+    "team": "TBL"
+  },
+  {
+    "nhl_id": 8482131,
+    "full_name": "Donovan Sebrango",
+    "team": "FLA"
+  },
+  {
+    "nhl_id": 8476462,
+    "full_name": "Dougie Hamilton",
+    "team": "NJD"
+  },
+  {
+    "nhl_id": 8480208,
+    "full_name": "Drake Batherson",
+    "team": "OTT"
+  },
+  {
+    "nhl_id": 8474563,
+    "full_name": "Drew Doughty",
+    "team": "LAK"
+  },
+  {
+    "nhl_id": 8481563,
+    "full_name": "Drew Helleson",
+    "team": "ANA"
+  },
+  {
+    "nhl_id": 8482055,
+    "full_name": "Drew O'Connor",
+    "team": "VAN"
+  },
+  {
+    "nhl_id": 8481692,
+    "full_name": "Dustin Wolf",
+    "team": "CGY"
+  },
+  {
+    "nhl_id": 8481528,
+    "full_name": "Dylan Cozens",
+    "team": "OTT"
+  },
+  {
+    "nhl_id": 8476331,
+    "full_name": "Dylan DeMelo",
+    "team": "WPG"
+  },
+  {
+    "nhl_id": 8482699,
+    "full_name": "Dylan Guenther",
+    "team": "UTA"
+  },
+  {
+    "nhl_id": 8482077,
+    "full_name": "Dylan Holloway",
+    "team": "STL"
+  },
+  {
+    "nhl_id": 8477946,
+    "full_name": "Dylan Larkin",
+    "team": "DET"
+  },
+  {
+    "nhl_id": 8475795,
+    "full_name": "Dylan McIlrath",
+    "team": "WSH"
+  },
+  {
+    "nhl_id": 8480049,
+    "full_name": "Dylan Samberg",
+    "team": "WPG"
+  },
+  {
+    "nhl_id": 8478440,
+    "full_name": "Dylan Strome",
+    "team": "WSH"
+  },
+  {
+    "nhl_id": 8478062,
+    "full_name": "Dysin Mayo",
+    "team": "CBJ"
+  },
+  {
+    "nhl_id": 8484158,
+    "full_name": "Easton Cowan",
+    "team": "TOR"
+  },
+  {
+    "nhl_id": 8480009,
+    "full_name": "Eeli Tolvanen",
+    "team": "SEA"
+  },
+  {
+    "nhl_id": 8480185,
+    "full_name": "Eetu Luostarinen",
+    "team": "FLA"
+  },
+  {
+    "nhl_id": 8481178,
+    "full_name": "Egor Zamula",
+    "team": "PHI"
+  },
+  {
+    "nhl_id": 8477496,
+    "full_name": "Elias Lindholm",
+    "team": "BOS"
+  },
+  {
+    "nhl_id": 8480012,
+    "full_name": "Elias Pettersson",
+    "team": "VAN"
+  },
+  {
+    "nhl_id": 8483678,
+    "full_name": "Elias Pettersson",
+    "team": "VAN"
+  },
+  {
+    "nhl_id": 8481725,
+    "full_name": "Elmer Soderblom",
+    "team": "DET"
+  },
+  {
+    "nhl_id": 8478007,
+    "full_name": "Elvis Merzlikins",
+    "team": "CBJ"
+  },
+  {
+    "nhl_id": 8482126,
+    "full_name": "Emil Andrae",
+    "team": "PHI"
+  },
+  {
+    "nhl_id": 8482476,
+    "full_name": "Emil Heineman",
+    "team": "NYI"
+  },
+  {
+    "nhl_id": 8482929,
+    "full_name": "Emil Lilleberg",
+    "team": "TBL"
+  },
+  {
+    "nhl_id": 8484471,
+    "full_name": "Emmitt Finnie",
+    "team": "DET"
+  },
+  {
+    "nhl_id": 8477480,
+    "full_name": "Eric Comrie",
+    "team": "WPG"
+  },
+  {
+    "nhl_id": 8480762,
+    "full_name": "Eric Robinson",
+    "team": "CAR"
+  },
+  {
+    "nhl_id": 8478416,
+    "full_name": "Erik Cernak",
+    "team": "TBL"
+  },
+  {
+    "nhl_id": 8475790,
+    "full_name": "Erik Gudbranson",
+    "team": "CBJ"
+  },
+  {
+    "nhl_id": 8475287,
+    "full_name": "Erik Haula",
+    "team": "NSH"
+  },
+  {
+    "nhl_id": 8474578,
+    "full_name": "Erik Karlsson",
+    "team": "PIT"
+  },
+  {
+    "nhl_id": 8476902,
+    "full_name": "Esa Lindell",
+    "team": "DAL"
+  },
+  {
+    "nhl_id": 8478451,
+    "full_name": "Ethan Bear",
+    "team": "NYI"
+  },
+  {
+    "nhl_id": 8482206,
+    "full_name": "Ethan Cardwell",
+    "team": "SJS"
+  },
+  {
+    "nhl_id": 8483573,
+    "full_name": "Ethen Frank",
+    "team": "WSH"
+  },
+  {
+    "nhl_id": 8480803,
+    "full_name": "Evan Bouchard",
+    "team": "EDM"
+  },
+  {
+    "nhl_id": 8478542,
+    "full_name": "Evan Rodrigues",
+    "team": "FLA"
+  },
+  {
+    "nhl_id": 8475169,
+    "full_name": "Evander Kane",
+    "team": "VAN"
+  },
+  {
+    "nhl_id": 8471215,
+    "full_name": "Evgeni Malkin",
+    "team": "PIT"
+  },
+  {
+    "nhl_id": 8474149,
+    "full_name": "Evgenii Dadonov",
+    "team": "NJD"
+  },
+  {
+    "nhl_id": 8480188,
+    "full_name": "Fabian Zetterlund",
+    "team": "OTT"
+  },
+  {
+    "nhl_id": 8482768,
+    "full_name": "Fedor Svechkov",
+    "team": "NSH"
+  },
+  {
+    "nhl_id": 8480078,
+    "full_name": "Filip Chytil",
+    "team": "VAN"
+  },
+  {
+    "nhl_id": 8476887,
+    "full_name": "Filip Forsberg",
+    "team": "NSH"
+  },
+  {
+    "nhl_id": 8479406,
+    "full_name": "Filip Gustavsson",
+    "team": "MIN"
+  },
+  {
+    "nhl_id": 8480842,
+    "full_name": "Filip Hallander",
+    "team": "PIT"
+  },
+  {
+    "nhl_id": 8479425,
+    "full_name": "Filip Hronek",
+    "team": "VAN"
+  },
+  {
+    "nhl_id": 8483493,
+    "full_name": "Frank Nazar",
+    "team": "CHI"
+  },
+  {
+    "nhl_id": 8478366,
+    "full_name": "Frank Vatrano",
+    "team": "ANA"
+  },
+  {
+    "nhl_id": 8483489,
+    "full_name": "Fraser Minten",
+    "team": "BOS"
+  },
+  {
+    "nhl_id": 8477919,
+    "full_name": "Frederick Gaudreau",
+    "team": "SEA"
+  },
+  {
+    "nhl_id": 8475883,
+    "full_name": "Frederik Andersen",
+    "team": "CAR"
+  },
+  {
+    "nhl_id": 8476455,
+    "full_name": "Gabriel Landeskog",
+    "team": "COL"
+  },
+  {
+    "nhl_id": 8480014,
+    "full_name": "Gabriel Vilardi",
+    "team": "WPG"
+  },
+  {
+    "nhl_id": 8482201,
+    "full_name": "Gage Goncalves",
+    "team": "TBL"
+  },
+  {
+    "nhl_id": 8477903,
+    "full_name": "Garnet Hathaway",
+    "team": "PHI"
+  },
+  {
+    "nhl_id": 8484149,
+    "full_name": "Gavin Brindley",
+    "team": "COL"
+  },
+  {
+    "nhl_id": 8478055,
+    "full_name": "Gustav Forsling",
+    "team": "FLA"
+  },
+  {
+    "nhl_id": 8474679,
+    "full_name": "Gustav Nyquist",
+    "team": "WPG"
+  },
+  {
+    "nhl_id": 8476854,
+    "full_name": "Hampus Lindholm",
+    "team": "BOS"
+  },
+  {
+    "nhl_id": 8484839,
+    "full_name": "Harrison Brunicke",
+    "team": "PIT"
+  },
+  {
+    "nhl_id": 8477938,
+    "full_name": "Haydn Fleury",
+    "team": "WPG"
+  },
+  {
+    "nhl_id": 8482148,
+    "full_name": "Hendrix Lapierre",
+    "team": "WSH"
+  },
+  {
+    "nhl_id": 8480035,
+    "full_name": "Henri Jokiharju",
+    "team": "BOS"
+  },
+  {
+    "nhl_id": 8474013,
+    "full_name": "Ian Cole",
+    "team": "UTA"
+  },
+  {
+    "nhl_id": 8482178,
+    "full_name": "Ian Moore",
+    "team": "ANA"
+  },
+  {
+    "nhl_id": 8478048,
+    "full_name": "Igor Shesterkin",
+    "team": "NYR"
+  },
+  {
+    "nhl_id": 8480950,
+    "full_name": "Ilya Lyubushkin",
+    "team": "DAL"
+  },
+  {
+    "nhl_id": 8481624,
+    "full_name": "Ilya Mikheyev",
+    "team": "CHI"
+  },
+  {
+    "nhl_id": 8482470,
+    "full_name": "Ilya Solovyov",
+    "team": "COL"
+  },
+  {
+    "nhl_id": 8478009,
+    "full_name": "Ilya Sorokin",
+    "team": "NYI"
+  },
+  {
+    "nhl_id": 8483455,
+    "full_name": "Isaac Howard",
+    "team": "EDM"
+  },
+  {
+    "nhl_id": 8480806,
+    "full_name": "Isac Lundestrom",
+    "team": "CBJ"
+  },
+  {
+    "nhl_id": 8482765,
+    "full_name": "Isak Rosen",
+    "team": "BUF"
+  },
+  {
+    "nhl_id": 8477964,
+    "full_name": "Ivan Barbashev",
+    "team": "VGK"
+  },
+  {
+    "nhl_id": 8484984,
+    "full_name": "Ivan Demidov",
+    "team": "MTL"
+  },
+  {
+    "nhl_id": 8478500,
+    "full_name": "Ivan Provorov",
+    "team": "CBJ"
+  },
+  {
+    "nhl_id": 8482655,
+    "full_name": "J.J. Moser",
+    "team": "TBL"
+  },
+  {
+    "nhl_id": 8477456,
+    "full_name": "J.T. Compher",
+    "team": "DET"
+  },
+  {
+    "nhl_id": 8476468,
+    "full_name": "J.T. Miller",
+    "team": "NYR"
+  },
+  {
+    "nhl_id": 8482175,
+    "full_name": "JJ Peterka",
+    "team": "UTA"
+  },
+  {
+    "nhl_id": 8476958,
+    "full_name": "Jaccob Slavin",
+    "team": "CAR"
+  },
+  {
+    "nhl_id": 8480835,
+    "full_name": "Jack Drury",
+    "team": "COL"
+  },
+  {
+    "nhl_id": 8478403,
+    "full_name": "Jack Eichel",
+    "team": "VGK"
+  },
+  {
+    "nhl_id": 8482090,
+    "full_name": "Jack Finley",
+    "team": "TBL"
+  },
+  {
+    "nhl_id": 8481559,
+    "full_name": "Jack Hughes",
+    "team": "NJD"
+  },
+  {
+    "nhl_id": 8480855,
+    "full_name": "Jack McBain",
+    "team": "UTA"
+  },
+  {
+    "nhl_id": 8482097,
+    "full_name": "Jack Quinn",
+    "team": "BUF"
+  },
+  {
+    "nhl_id": 8478458,
+    "full_name": "Jack Roslovic",
+    "team": "EDM"
+  },
+  {
+    "nhl_id": 8482809,
+    "full_name": "Jackson Blake",
+    "team": "CAR"
+  },
+  {
+    "nhl_id": 8481605,
+    "full_name": "Jackson LaCombe",
+    "team": "ANA"
+  },
+  {
+    "nhl_id": 8480879,
+    "full_name": "Jacob Bernard-Docker",
+    "team": "DET"
+  },
+  {
+    "nhl_id": 8480196,
+    "full_name": "Jacob Bryson",
+    "team": "BUF"
+  },
+  {
+    "nhl_id": 8481848,
+    "full_name": "Jacob Gaucher",
+    "team": "PHI"
+  },
+  {
+    "nhl_id": 8474593,
+    "full_name": "Jacob Markstrom",
+    "team": "NJD"
+  },
+  {
+    "nhl_id": 8479421,
+    "full_name": "Jacob Moverare",
+    "team": "LAK"
+  },
+  {
+    "nhl_id": 8476885,
+    "full_name": "Jacob Trouba",
+    "team": "ANA"
+  },
+  {
+    "nhl_id": 8475768,
+    "full_name": "Jaden Schwartz",
+    "team": "SEA"
+  },
+  {
+    "nhl_id": 8474596,
+    "full_name": "Jake Allen",
+    "team": "NJD"
+  },
+  {
+    "nhl_id": 8479402,
+    "full_name": "Jake Bean",
+    "team": "CGY"
+  },
+  {
+    "nhl_id": 8481161,
+    "full_name": "Jake Christiansen",
+    "team": "CBJ"
+  },
+  {
+    "nhl_id": 8478498,
+    "full_name": "Jake DeBrusk",
+    "team": "VAN"
+  },
+  {
+    "nhl_id": 8478133,
+    "full_name": "Jake Evans",
+    "team": "MTL"
+  },
+  {
+    "nhl_id": 8477404,
+    "full_name": "Jake Guentzel",
+    "team": "TBL"
+  },
+  {
+    "nhl_id": 8476931,
+    "full_name": "Jake McCabe",
+    "team": "TOR"
+  },
+  {
+    "nhl_id": 8478136,
+    "full_name": "Jake Middleton",
+    "team": "MIN"
+  },
+  {
+    "nhl_id": 8482089,
+    "full_name": "Jake Neighbours",
+    "team": "STL"
+  },
+  {
+    "nhl_id": 8479979,
+    "full_name": "Jake Oettinger",
+    "team": "DAL"
+  },
+  {
+    "nhl_id": 8482105,
+    "full_name": "Jake Sanderson",
+    "team": "OTT"
+  },
+  {
+    "nhl_id": 8478013,
+    "full_name": "Jake Walman",
+    "team": "EDM"
+  },
+  {
+    "nhl_id": 8479345,
+    "full_name": "Jakob Chychrun",
+    "team": "WSH"
+  },
+  {
+    "nhl_id": 8482487,
+    "full_name": "Jakub Dobes",
+    "team": "MTL"
+  },
+  {
+    "nhl_id": 8478970,
+    "full_name": "Jalen Chatfield",
+    "team": "CAR"
+  },
+  {
+    "nhl_id": 8474037,
+    "full_name": "James van Riemsdyk",
+    "team": "DET"
+  },
+  {
+    "nhl_id": 8473994,
+    "full_name": "Jamie Benn",
+    "team": "DAL"
+  },
+  {
+    "nhl_id": 8482142,
+    "full_name": "Jamie Drysdale",
+    "team": "PHI"
+  },
+  {
+    "nhl_id": 8476467,
+    "full_name": "Jamie Oleksiak",
+    "team": "SEA"
+  },
+  {
+    "nhl_id": 8483497,
+    "full_name": "Jani Nyman",
+    "team": "SEA"
+  },
+  {
+    "nhl_id": 8478424,
+    "full_name": "Jansen Harkins",
+    "team": "ANA"
+  },
+  {
+    "nhl_id": 8477955,
+    "full_name": "Jared McCann",
+    "team": "SEA"
+  },
+  {
+    "nhl_id": 8474716,
+    "full_name": "Jared Spurgeon",
+    "team": "MIN"
+  },
+  {
+    "nhl_id": 8482877,
+    "full_name": "Jaroslav Chmelar",
+    "team": "NYR"
+  },
+  {
+    "nhl_id": 8477450,
+    "full_name": "Jason Dickinson",
+    "team": "CHI"
+  },
+  {
+    "nhl_id": 8480027,
+    "full_name": "Jason Robertson",
+    "team": "DAL"
+  },
+  {
+    "nhl_id": 8475722,
+    "full_name": "Jason Zucker",
+    "team": "BUF"
+  },
+  {
+    "nhl_id": 8481593,
+    "full_name": "Jayden Struble",
+    "team": "MTL"
+  },
+  {
+    "nhl_id": 8476419,
+    "full_name": "Jean-Gabriel Pageau",
+    "team": "NYI"
+  },
+  {
+    "nhl_id": 8482408,
+    "full_name": "Jeff Malott",
+    "team": "LAK"
+  },
+  {
+    "nhl_id": 8473507,
+    "full_name": "Jeff Petry",
+    "team": "FLA"
+  },
+  {
+    "nhl_id": 8475784,
+    "full_name": "Jeff Skinner",
+    "team": "SJS"
+  },
+  {
+    "nhl_id": 8479705,
+    "full_name": "Jeffrey Viel",
+    "team": "BOS"
+  },
+  {
+    "nhl_id": 8478468,
+    "full_name": "Jeremy Lauzon",
+    "team": "VGK"
+  },
+  {
+    "nhl_id": 8480280,
+    "full_name": "Jeremy Swayman",
+    "team": "BOS"
+  },
+  {
+    "nhl_id": 8480003,
+    "full_name": "Jesper Boqvist",
+    "team": "FLA"
+  },
+  {
+    "nhl_id": 8479407,
+    "full_name": "Jesper Bratt",
+    "team": "NJD"
+  },
+  {
+    "nhl_id": 8482661,
+    "full_name": "Jesper Wallstedt",
+    "team": "MIN"
+  },
+  {
+    "nhl_id": 8480829,
+    "full_name": "Jesperi Kotkaniemi",
+    "team": "CAR"
+  },
+  {
+    "nhl_id": 8482982,
+    "full_name": "Jet Greaves",
+    "team": "CBJ"
+  },
+  {
+    "nhl_id": 8483516,
+    "full_name": "Jimmy Snuggerud",
+    "team": "STL"
+  },
+  {
+    "nhl_id": 8483468,
+    "full_name": "Jiri Kulich",
+    "team": "BUF"
+  },
+  {
+    "nhl_id": 8480813,
+    "full_name": "Joe Veleno",
+    "team": "MTL"
+  },
+  {
+    "nhl_id": 8476469,
+    "full_name": "Joel Armia",
+    "team": "LAK"
+  },
+  {
+    "nhl_id": 8482446,
+    "full_name": "Joel Blomqvist",
+    "team": "PIT"
+  },
+  {
+    "nhl_id": 8476441,
+    "full_name": "Joel Edmundson",
+    "team": "LAK"
+  },
+  {
+    "nhl_id": 8478493,
+    "full_name": "Joel Eriksson Ek",
+    "team": "MIN"
+  },
+  {
+    "nhl_id": 8480797,
+    "full_name": "Joel Farabee",
+    "team": "CGY"
+  },
+  {
+    "nhl_id": 8477810,
+    "full_name": "Joel Hanley",
+    "team": "CGY"
+  },
+  {
+    "nhl_id": 8480981,
+    "full_name": "Joel Hofer",
+    "team": "STL"
+  },
+  {
+    "nhl_id": 8481641,
+    "full_name": "Joel Kiviranta",
+    "team": "COL"
+  },
+  {
+    "nhl_id": 8482911,
+    "full_name": "Joel Nystrom",
+    "team": "CAR"
+  },
+  {
+    "nhl_id": 8478916,
+    "full_name": "Joey Daccord",
+    "team": "SEA"
+  },
+  {
+    "nhl_id": 8481556,
+    "full_name": "John Beecher",
+    "team": "BOS"
+  },
+  {
+    "nhl_id": 8474590,
+    "full_name": "John Carlson",
+    "team": "WSH"
+  },
+  {
+    "nhl_id": 8476434,
+    "full_name": "John Gibson",
+    "team": "DET"
+  },
+  {
+    "nhl_id": 8475906,
+    "full_name": "John Klingberg",
+    "team": "SJS"
+  },
+  {
+    "nhl_id": 8478507,
+    "full_name": "John Marino",
+    "team": "UTA"
+  },
+  {
+    "nhl_id": 8475166,
+    "full_name": "John Tavares",
+    "team": "TOR"
+  },
+  {
+    "nhl_id": 8479981,
+    "full_name": "Jonah Gadjovich",
+    "team": "FLA"
+  },
+  {
+    "nhl_id": 8476463,
+    "full_name": "Jonas Brodin",
+    "team": "MIN"
+  },
+  {
+    "nhl_id": 8477992,
+    "full_name": "Jonas Johansson",
+    "team": "TBL"
+  },
+  {
+    "nhl_id": 8478399,
+    "full_name": "Jonas Siegenthaler",
+    "team": "NJD"
+  },
+  {
+    "nhl_id": 8481013,
+    "full_name": "Jonatan Berggren",
+    "team": "DET"
+  },
+  {
+    "nhl_id": 8481219,
+    "full_name": "Jonathan Aspirot",
+    "team": "BOS"
+  },
+  {
+    "nhl_id": 8477494,
+    "full_name": "Jonathan Drouin",
+    "team": "NYI"
+  },
+  {
+    "nhl_id": 8476456,
+    "full_name": "Jonathan Huberdeau",
+    "team": "CGY"
+  },
+  {
+    "nhl_id": 8483476,
+    "full_name": "Jonathan Lekkerimäki",
+    "team": "VAN"
+  },
+  {
+    "nhl_id": 8476539,
+    "full_name": "Jonathan Marchessault",
+    "team": "NSH"
+  },
+  {
+    "nhl_id": 8471734,
+    "full_name": "Jonathan Quick",
+    "team": "NYR"
+  },
+  {
+    "nhl_id": 8473604,
+    "full_name": "Jonathan Toews",
+    "team": "WPG"
+  },
+  {
+    "nhl_id": 8477380,
+    "full_name": "Jonny Brodzinski",
+    "team": "NYR"
+  },
+  {
+    "nhl_id": 8476914,
+    "full_name": "Joonas Korpisalo",
+    "team": "BOS"
+  },
+  {
+    "nhl_id": 8476412,
+    "full_name": "Jordan Binnington",
+    "team": "STL"
+  },
+  {
+    "nhl_id": 8474586,
+    "full_name": "Jordan Eberle",
+    "team": "SEA"
+  },
+  {
+    "nhl_id": 8478413,
+    "full_name": "Jordan Greenway",
+    "team": "BUF"
+  },
+  {
+    "nhl_id": 8480887,
+    "full_name": "Jordan Harris",
+    "team": "BOS"
+  },
+  {
+    "nhl_id": 8479385,
+    "full_name": "Jordan Kyrou",
+    "team": "STL"
+  },
+  {
+    "nhl_id": 8476921,
+    "full_name": "Jordan Martinook",
+    "team": "CAR"
+  },
+  {
+    "nhl_id": 8481606,
+    "full_name": "Jordan Spence",
+    "team": "OTT"
+  },
+  {
+    "nhl_id": 8473533,
+    "full_name": "Jordan Staal",
+    "team": "CAR"
+  },
+  {
+    "nhl_id": 8476981,
+    "full_name": "Josh Anderson",
+    "team": "MTL"
+  },
+  {
+    "nhl_id": 8482659,
+    "full_name": "Josh Doan",
+    "team": "BUF"
+  },
+  {
+    "nhl_id": 8482623,
+    "full_name": "Josh Dunne",
+    "team": "BUF"
+  },
+  {
+    "nhl_id": 8476312,
+    "full_name": "Josh Manson",
+    "team": "COL"
+  },
+  {
+    "nhl_id": 8477504,
+    "full_name": "Josh Morrissey",
+    "team": "WPG"
+  },
+  {
+    "nhl_id": 8480064,
+    "full_name": "Josh Norris",
+    "team": "BUF"
+  },
+  {
+    "nhl_id": 8479372,
+    "full_name": "Joshua Mahura",
+    "team": "SEA"
+  },
+  {
+    "nhl_id": 8477996,
+    "full_name": "Juho Lammikko",
+    "team": "NJD"
+  },
+  {
+    "nhl_id": 8483515,
+    "full_name": "Juraj Slafkovský",
+    "team": "MTL"
+  },
+  {
+    "nhl_id": 8482111,
+    "full_name": "Justin Barron",
+    "team": "NSH"
+  },
+  {
+    "nhl_id": 8479638,
+    "full_name": "Justin Brazeau",
+    "team": "PIT"
+  },
+  {
+    "nhl_id": 8479941,
+    "full_name": "Justin Danforth",
+    "team": "BUF"
+  },
+  {
+    "nhl_id": 8475753,
+    "full_name": "Justin Faulk",
+    "team": "STL"
+  },
+  {
+    "nhl_id": 8484829,
+    "full_name": "Justin Hryckowian",
+    "team": "DAL"
+  },
+  {
+    "nhl_id": 8477993,
+    "full_name": "Justin Kirkland",
+    "team": "CGY"
+  },
+  {
+    "nhl_id": 8482088,
+    "full_name": "Justin Sourdif",
+    "team": "WSH"
+  },
+  {
+    "nhl_id": 8481020,
+    "full_name": "Justus Annunen",
+    "team": "NSH"
+  },
+  {
+    "nhl_id": 8477424,
+    "full_name": "Juuse Saros",
+    "team": "NSH"
+  },
+  {
+    "nhl_id": 8481704,
+    "full_name": "Juuso Parssinen",
+    "team": "NYR"
+  },
+  {
+    "nhl_id": 8480817,
+    "full_name": "K'Andre Miller",
+    "team": "CAR"
+  },
+  {
+    "nhl_id": 8481554,
+    "full_name": "Kaapo Kakko",
+    "team": "SEA"
+  },
+  {
+    "nhl_id": 8481527,
+    "full_name": "Kaedan Korczak",
+    "team": "VGK"
+  },
+  {
+    "nhl_id": 8482087,
+    "full_name": "Kaiden Guhle",
+    "team": "MTL"
+  },
+  {
+    "nhl_id": 8479977,
+    "full_name": "Kailer Yamamoto",
+    "team": "UTA"
+  },
+  {
+    "nhl_id": 8478872,
+    "full_name": "Karel Vejmelka",
+    "team": "UTA"
+  },
+  {
+    "nhl_id": 8477953,
+    "full_name": "Kasperi Kapanen",
+    "team": "EDM"
+  },
+  {
+    "nhl_id": 8478434,
+    "full_name": "Keegan Kolesar",
+    "team": "VGK"
+  },
+  {
+    "nhl_id": 8482660,
+    "full_name": "Kent Johnson",
+    "team": "CBJ"
+  },
+  {
+    "nhl_id": 8480860,
+    "full_name": "Kevin Bahl",
+    "team": "CGY"
+  },
+  {
+    "nhl_id": 8477942,
+    "full_name": "Kevin Fiala",
+    "team": "LAK"
+  },
+  {
+    "nhl_id": 8475763,
+    "full_name": "Kevin Hayes",
+    "team": "PIT"
+  },
+  {
+    "nhl_id": 8480947,
+    "full_name": "Kevin Lankinen",
+    "team": "VAN"
+  },
+  {
+    "nhl_id": 8479291,
+    "full_name": "Kevin Rooney",
+    "team": "UTA"
+  },
+  {
+    "nhl_id": 8478831,
+    "full_name": "Kevin Stenlund",
+    "team": "UTA"
+  },
+  {
+    "nhl_id": 8480748,
+    "full_name": "Kiefer Sherwood",
+    "team": "VAN"
+  },
+  {
+    "nhl_id": 8481523,
+    "full_name": "Kirby Dach",
+    "team": "MTL"
+  },
+  {
+    "nhl_id": 8478864,
+    "full_name": "Kirill Kaprizov",
+    "team": "MIN"
+  },
+  {
+    "nhl_id": 8483467,
+    "full_name": "Kirill Kudryavtsev",
+    "team": "VAN"
+  },
+  {
+    "nhl_id": 8480893,
+    "full_name": "Kirill Marchenko",
+    "team": "CBJ"
+  },
+  {
+    "nhl_id": 8471724,
+    "full_name": "Kris Letang",
+    "team": "PIT"
+  },
+  {
+    "nhl_id": 8477073,
+    "full_name": "Kurtis MacDermid",
+    "team": "OTT"
+  },
+  {
+    "nhl_id": 8478476,
+    "full_name": "Kyle Capobianco",
+    "team": "DAL"
+  },
+  {
+    "nhl_id": 8478398,
+    "full_name": "Kyle Connor",
+    "team": "WPG"
+  },
+  {
+    "nhl_id": 8481237,
+    "full_name": "Kyle MacLean",
+    "team": "NYI"
+  },
+  {
+    "nhl_id": 8475151,
+    "full_name": "Kyle Palmieri",
+    "team": "NYI"
+  },
+  {
+    "nhl_id": 8482172,
+    "full_name": "Landon Slaggert",
+    "team": "CHI"
+  },
+  {
+    "nhl_id": 8483457,
+    "full_name": "Lane Hutson",
+    "team": "MTL"
+  },
+  {
+    "nhl_id": 8474189,
+    "full_name": "Lars Eller",
+    "team": "OTT"
+  },
+  {
+    "nhl_id": 8478474,
+    "full_name": "Lawson Crouse",
+    "team": "UTA"
+  },
+  {
+    "nhl_id": 8482447,
+    "full_name": "Leevi Meriläinen",
+    "team": "OTT"
+  },
+  {
+    "nhl_id": 8484153,
+    "full_name": "Leo Carlsson",
+    "team": "ANA"
+  },
+  {
+    "nhl_id": 8477934,
+    "full_name": "Leon Draisaitl",
+    "team": "EDM"
+  },
+  {
+    "nhl_id": 8477070,
+    "full_name": "Liam O'Brien",
+    "team": "UTA"
+  },
+  {
+    "nhl_id": 8483425,
+    "full_name": "Lian Bichsel",
+    "team": "DAL"
+  },
+  {
+    "nhl_id": 8481024,
+    "full_name": "Linus Karlsson",
+    "team": "VAN"
+  },
+  {
+    "nhl_id": 8476999,
+    "full_name": "Linus Ullmark",
+    "team": "OTT"
+  },
+  {
+    "nhl_id": 8483431,
+    "full_name": "Logan Cooley",
+    "team": "UTA"
+  },
+  {
+    "nhl_id": 8482733,
+    "full_name": "Logan Mailloux",
+    "team": "STL"
+  },
+  {
+    "nhl_id": 8482702,
+    "full_name": "Logan Stankoven",
+    "team": "CAR"
+  },
+  {
+    "nhl_id": 8479378,
+    "full_name": "Logan Stanley",
+    "team": "WPG"
+  },
+  {
+    "nhl_id": 8480313,
+    "full_name": "Logan Thompson",
+    "team": "WSH"
+  },
+  {
+    "nhl_id": 8481806,
+    "full_name": "Louis Crevier",
+    "team": "CHI"
+  },
+  {
+    "nhl_id": 8482078,
+    "full_name": "Lucas Raymond",
+    "team": "DET"
+  },
+  {
+    "nhl_id": 8480843,
+    "full_name": "Lukas Dostal",
+    "team": "ANA"
+  },
+  {
+    "nhl_id": 8482117,
+    "full_name": "Lukas Reichel",
+    "team": "VAN"
+  },
+  {
+    "nhl_id": 8482146,
+    "full_name": "Luke Evangelista",
+    "team": "NSH"
+  },
+  {
+    "nhl_id": 8476822,
+    "full_name": "Luke Glendening",
+    "team": "NJD"
+  },
+  {
+    "nhl_id": 8482684,
+    "full_name": "Luke Hughes",
+    "team": "NJD"
+  },
+  {
+    "nhl_id": 8479316,
+    "full_name": "Luke Kunin",
+    "team": "FLA"
+  },
+  {
+    "nhl_id": 8474568,
+    "full_name": "Luke Schenn",
+    "team": "WPG"
+  },
+  {
+    "nhl_id": 8477346,
+    "full_name": "MacKenzie Weegar",
+    "team": "CGY"
+  },
+  {
+    "nhl_id": 8478406,
+    "full_name": "Mackenzie Blackwood",
+    "team": "COL"
+  },
+  {
+    "nhl_id": 8476907,
+    "full_name": "Mackenzie MacEachern",
+    "team": "VAN"
+  },
+  {
+    "nhl_id": 8482713,
+    "full_name": "Mackie Samoskevich",
+    "team": "FLA"
+  },
+  {
+    "nhl_id": 8484801,
+    "full_name": "Macklin Celebrini",
+    "team": "SJS"
+  },
+  {
+    "nhl_id": 8482177,
+    "full_name": "Marat Khusnutdinov",
+    "team": "BOS"
+  },
+  {
+    "nhl_id": 8483397,
+    "full_name": "Marc McLaughlin",
+    "team": "NJD"
+  },
+  {
+    "nhl_id": 8483464,
+    "full_name": "Marco Kasper",
+    "team": "DET"
+  },
+  {
+    "nhl_id": 8482079,
+    "full_name": "Marco Rossi",
+    "team": "MIN"
+  },
+  {
+    "nhl_id": 8475220,
+    "full_name": "Marcus Foligno",
+    "team": "MIN"
+  },
+  {
+    "nhl_id": 8475149,
+    "full_name": "Marcus Johansson",
+    "team": "MIN"
+  },
+  {
+    "nhl_id": 8477969,
+    "full_name": "Marcus Pettersson",
+    "team": "VAN"
+  },
+  {
+    "nhl_id": 8479983,
+    "full_name": "Mario Ferraro",
+    "team": "SJS"
+  },
+  {
+    "nhl_id": 8476873,
+    "full_name": "Mark Jankowski",
+    "team": "CAR"
+  },
+  {
+    "nhl_id": 8480355,
+    "full_name": "Mark Kastelic",
+    "team": "BOS"
+  },
+  {
+    "nhl_id": 8476460,
+    "full_name": "Mark Scheifele",
+    "team": "WPG"
+  },
+  {
+    "nhl_id": 8475913,
+    "full_name": "Mark Stone",
+    "team": "VGK"
+  },
+  {
+    "nhl_id": 8480796,
+    "full_name": "Martin Fehérváry",
+    "team": "WSH"
+  },
+  {
+    "nhl_id": 8480039,
+    "full_name": "Martin Necas",
+    "team": "COL"
+  },
+  {
+    "nhl_id": 8481028,
+    "full_name": "Martin Pospisil",
+    "team": "CGY"
+  },
+  {
+    "nhl_id": 8478891,
+    "full_name": "Mason Appleton",
+    "team": "DET"
+  },
+  {
+    "nhl_id": 8477419,
+    "full_name": "Mason Geertsen",
+    "team": "BUF"
+  },
+  {
+    "nhl_id": 8482511,
+    "full_name": "Mason Lohrei",
+    "team": "BOS"
+  },
+  {
+    "nhl_id": 8478975,
+    "full_name": "Mason Marchment",
+    "team": "SEA"
+  },
+  {
+    "nhl_id": 8482745,
+    "full_name": "Mason McTavish",
+    "team": "ANA"
+  },
+  {
+    "nhl_id": 8478445,
+    "full_name": "Mathew Barzal",
+    "team": "NYI"
+  },
+  {
+    "nhl_id": 8476856,
+    "full_name": "Mathew Dumba",
+    "team": "PIT"
+  },
+  {
+    "nhl_id": 8478472,
+    "full_name": "Mathieu Joseph",
+    "team": "STL"
+  },
+  {
+    "nhl_id": 8479671,
+    "full_name": "Mathieu Olivier",
+    "team": "CBJ"
+  },
+  {
+    "nhl_id": 8481711,
+    "full_name": "Matias Maccelli",
+    "team": "TOR"
+  },
+  {
+    "nhl_id": 8481557,
+    "full_name": "Matt Boldy",
+    "team": "MIN"
+  },
+  {
+    "nhl_id": 8482679,
+    "full_name": "Matt Coronato",
+    "team": "CGY"
+  },
+  {
+    "nhl_id": 8475168,
+    "full_name": "Matt Duchene",
+    "team": "DAL"
+  },
+  {
+    "nhl_id": 8476891,
+    "full_name": "Matt Grzelcyk",
+    "team": "CHI"
+  },
+  {
+    "nhl_id": 8476899,
+    "full_name": "Matt Murray",
+    "team": "SEA"
+  },
+  {
+    "nhl_id": 8482460,
+    "full_name": "Matt Rempe",
+    "team": "NYR"
+  },
+  {
+    "nhl_id": 8478911,
+    "full_name": "Matt Roy",
+    "team": "WSH"
+  },
+  {
+    "nhl_id": 8483512,
+    "full_name": "Matt Savoie",
+    "team": "EDM"
+  },
+  {
+    "nhl_id": 8482516,
+    "full_name": "Matthew Kessel",
+    "team": "STL"
+  },
+  {
+    "nhl_id": 8482720,
+    "full_name": "Matthew Knies",
+    "team": "TOR"
+  },
+  {
+    "nhl_id": 8481525,
+    "full_name": "Matthew Robertson",
+    "team": "NYR"
+  },
+  {
+    "nhl_id": 8485366,
+    "full_name": "Matthew Schaefer",
+    "team": "NYI"
+  },
+  {
+    "nhl_id": 8484241,
+    "full_name": "Matthew Wood",
+    "team": "NSH"
+  },
+  {
+    "nhl_id": 8475218,
+    "full_name": "Mattias Ekholm",
+    "team": "EDM"
+  },
+  {
+    "nhl_id": 8477406,
+    "full_name": "Mattias Janmark",
+    "team": "EDM"
+  },
+  {
+    "nhl_id": 8480807,
+    "full_name": "Mattias Samuelsson",
+    "team": "BUF"
+  },
+  {
+    "nhl_id": 8482665,
+    "full_name": "Matty Beniers",
+    "team": "SEA"
+  },
+  {
+    "nhl_id": 8484387,
+    "full_name": "Matvei Michkov",
+    "team": "PHI"
+  },
+  {
+    "nhl_id": 8482145,
+    "full_name": "Mavrik Bourque",
+    "team": "DAL"
+  },
+  {
+    "nhl_id": 8481719,
+    "full_name": "Max Crozier",
+    "team": "TBL"
+  },
+  {
+    "nhl_id": 8477503,
+    "full_name": "Max Domi",
+    "team": "TOR"
+  },
+  {
+    "nhl_id": 8484136,
+    "full_name": "Max Sasson",
+    "team": "VAN"
+  },
+  {
+    "nhl_id": 8485702,
+    "full_name": "Max Shabanov",
+    "team": "NYI"
+  },
+  {
+    "nhl_id": 8484958,
+    "full_name": "Maxim Tsyplakov",
+    "team": "NYI"
+  },
+  {
+    "nhl_id": 8478020,
+    "full_name": "Michael Amadio",
+    "team": "OTT"
+  },
+  {
+    "nhl_id": 8478047,
+    "full_name": "Michael Bunting",
+    "team": "NSH"
+  },
+  {
+    "nhl_id": 8479619,
+    "full_name": "Michael Carcone",
+    "team": "UTA"
+  },
+  {
+    "nhl_id": 8479591,
+    "full_name": "Michael Eyssimont",
+    "team": "BOS"
+  },
+  {
+    "nhl_id": 8480891,
+    "full_name": "Michael Kesselring",
+    "team": "BUF"
+  },
+  {
+    "nhl_id": 8477446,
+    "full_name": "Michael McCarron",
+    "team": "NSH"
+  },
+  {
+    "nhl_id": 8485402,
+    "full_name": "Michael Misa",
+    "team": "SJS"
+  },
+  {
+    "nhl_id": 8479992,
+    "full_name": "Michael Rasmussen",
+    "team": "DET"
+  },
+  {
+    "nhl_id": 8476459,
+    "full_name": "Mika Zibanejad",
+    "team": "NYR"
+  },
+  {
+    "nhl_id": 8474150,
+    "full_name": "Mikael Backlund",
+    "team": "CGY"
+  },
+  {
+    "nhl_id": 8475798,
+    "full_name": "Mikael Granlund",
+    "team": "ANA"
+  },
+  {
+    "nhl_id": 8476875,
+    "full_name": "Mike Matheson",
+    "team": "MTL"
+  },
+  {
+    "nhl_id": 8476422,
+    "full_name": "Mike Reilly",
+    "team": "CAR"
+  },
+  {
+    "nhl_id": 8479998,
+    "full_name": "Mikey Anderson",
+    "team": "LAK"
+  },
+  {
+    "nhl_id": 8479410,
+    "full_name": "Mikhail Sergachev",
+    "team": "UTA"
+  },
+  {
+    "nhl_id": 8478420,
+    "full_name": "Mikko Rantanen",
+    "team": "DAL"
+  },
+  {
+    "nhl_id": 8477425,
+    "full_name": "Miles Wood",
+    "team": "CBJ"
+  },
+  {
+    "nhl_id": 8480036,
+    "full_name": "Miro Heiskanen",
+    "team": "DAL"
+  },
+  {
+    "nhl_id": 8478483,
+    "full_name": "Mitch Marner",
+    "team": "VGK"
+  },
+  {
+    "nhl_id": 8480289,
+    "full_name": "Morgan Barron",
+    "team": "WPG"
+  },
+  {
+    "nhl_id": 8480028,
+    "full_name": "Morgan Frost",
+    "team": "CGY"
+  },
+  {
+    "nhl_id": 8479987,
+    "full_name": "Morgan Geekie",
+    "team": "BOS"
+  },
+  {
+    "nhl_id": 8476853,
+    "full_name": "Morgan Rielly",
+    "team": "TOR"
+  },
+  {
+    "nhl_id": 8481542,
+    "full_name": "Moritz Seider",
+    "team": "DET"
+  },
+  {
+    "nhl_id": 8477220,
+    "full_name": "Nate Schmidt",
+    "team": "UTA"
+  },
+  {
+    "nhl_id": 8479414,
+    "full_name": "Nathan Bastian",
+    "team": "DAL"
+  },
+  {
+    "nhl_id": 8477492,
+    "full_name": "Nathan MacKinnon",
+    "team": "COL"
+  },
+  {
+    "nhl_id": 8477573,
+    "full_name": "Nathan Walker",
+    "team": "STL"
+  },
+  {
+    "nhl_id": 8475172,
+    "full_name": "Nazem Kadri",
+    "team": "CGY"
+  },
+  {
+    "nhl_id": 8480145,
+    "full_name": "Neal Pionk",
+    "team": "WPG"
+  },
+  {
+    "nhl_id": 8475343,
+    "full_name": "Nic Dowd",
+    "team": "WSH"
+  },
+  {
+    "nhl_id": 8481582,
+    "full_name": "Nicholas Robertson",
+    "team": "TOR"
+  },
+  {
+    "nhl_id": 8475760,
+    "full_name": "Nick Bjugstad",
+    "team": "STL"
+  },
+  {
+    "nhl_id": 8483565,
+    "full_name": "Nick Blankenburg",
+    "team": "NSH"
+  },
+  {
+    "nhl_id": 8476393,
+    "full_name": "Nick Cousins",
+    "team": "OTT"
+  },
+  {
+    "nhl_id": 8480084,
+    "full_name": "Nick DeSimone",
+    "team": "UTA"
+  },
+  {
+    "nhl_id": 8473422,
+    "full_name": "Nick Foligno",
+    "team": "CHI"
+  },
+  {
+    "nhl_id": 8475324,
+    "full_name": "Nick Jensen",
+    "team": "OTT"
+  },
+  {
+    "nhl_id": 8475181,
+    "full_name": "Nick Leddy",
+    "team": "SJS"
+  },
+  {
+    "nhl_id": 8477426,
+    "full_name": "Nick Paul",
+    "team": "TBL"
+  },
+  {
+    "nhl_id": 8480246,
+    "full_name": "Nick Perbix",
+    "team": "NSH"
+  },
+  {
+    "nhl_id": 8477951,
+    "full_name": "Nick Schmaltz",
+    "team": "UTA"
+  },
+  {
+    "nhl_id": 8476372,
+    "full_name": "Nick Seeler",
+    "team": "PHI"
+  },
+  {
+    "nhl_id": 8480018,
+    "full_name": "Nick Suzuki",
+    "team": "MTL"
+  },
+  {
+    "nhl_id": 8480002,
+    "full_name": "Nico Hischier",
+    "team": "NJD"
+  },
+  {
+    "nhl_id": 8481477,
+    "full_name": "Nico Sturm",
+    "team": "MIN"
+  },
+  {
+    "nhl_id": 8475235,
+    "full_name": "Nicolas Deslauriers",
+    "team": "PHI"
+  },
+  {
+    "nhl_id": 8479980,
+    "full_name": "Nicolas Hague",
+    "team": "NSH"
+  },
+  {
+    "nhl_id": 8478462,
+    "full_name": "Nicolas Roy",
+    "team": "TOR"
+  },
+  {
+    "nhl_id": 8482787,
+    "full_name": "Nikita Chibrikov",
+    "team": "WPG"
+  },
+  {
+    "nhl_id": 8483733,
+    "full_name": "Nikita Grebenkin",
+    "team": "PHI"
+  },
+  {
+    "nhl_id": 8476453,
+    "full_name": "Nikita Kucherov",
+    "team": "TBL"
+  },
+  {
+    "nhl_id": 8481754,
+    "full_name": "Nikita Nesterenko",
+    "team": "ANA"
+  },
+  {
+    "nhl_id": 8477507,
+    "full_name": "Nikita Zadorov",
+    "team": "BOS"
+  },
+  {
+    "nhl_id": 8478859,
+    "full_name": "Niko Mikkola",
+    "team": "FLA"
+  },
+  {
+    "nhl_id": 8477940,
+    "full_name": "Nikolaj Ehlers",
+    "team": "CAR"
+  },
+  {
+    "nhl_id": 8484321,
+    "full_name": "Nikolas Matinpalo",
+    "team": "OTT"
+  },
+  {
+    "nhl_id": 8482496,
+    "full_name": "Nils Aman",
+    "team": "VAN"
+  },
+  {
+    "nhl_id": 8481535,
+    "full_name": "Nils Hoglander",
+    "team": "VAN"
+  },
+  {
+    "nhl_id": 8480878,
+    "full_name": "Nils Lundkvist",
+    "team": "DAL"
+  },
+  {
+    "nhl_id": 8475799,
+    "full_name": "Nino Niederreiter",
+    "team": "WPG"
+  },
+  {
+    "nhl_id": 8480220,
+    "full_name": "Noah Cates",
+    "team": "PHI"
+  },
+  {
+    "nhl_id": 8480865,
+    "full_name": "Noah Dobson",
+    "team": "MTL"
+  },
+  {
+    "nhl_id": 8479393,
+    "full_name": "Noah Gregor",
+    "team": "FLA"
+  },
+  {
+    "nhl_id": 8478396,
+    "full_name": "Noah Hanifin",
+    "team": "VGK"
+  },
+  {
+    "nhl_id": 8478454,
+    "full_name": "Noah Juulsen",
+    "team": "PHI"
+  },
+  {
+    "nhl_id": 8483690,
+    "full_name": "Noah Laba",
+    "team": "NYR"
+  },
+  {
+    "nhl_id": 8481491,
+    "full_name": "Noah Philp",
+    "team": "EDM"
+  },
+  {
+    "nhl_id": 8478569,
+    "full_name": "Noel Acciari",
+    "team": "PIT"
+  },
+  {
+    "nhl_id": 8482803,
+    "full_name": "Olen Zellweger",
+    "team": "ANA"
+  },
+  {
+    "nhl_id": 8477416,
+    "full_name": "Oliver Bjorkstrand",
+    "team": "TBL"
+  },
+  {
+    "nhl_id": 8475171,
+    "full_name": "Oliver Ekman-Larsson",
+    "team": "TOR"
+  },
+  {
+    "nhl_id": 8482775,
+    "full_name": "Oliver Kapanen",
+    "team": "MTL"
+  },
+  {
+    "nhl_id": 8484197,
+    "full_name": "Oliver Moore",
+    "team": "CHI"
+  },
+  {
+    "nhl_id": 8480245,
+    "full_name": "Olle Lycksell",
+    "team": "OTT"
+  },
+  {
+    "nhl_id": 8476874,
+    "full_name": "Olli Määttä",
+    "team": "UTA"
+  },
+  {
+    "nhl_id": 8476292,
+    "full_name": "Ondrej Palat",
+    "team": "NJD"
+  },
+  {
+    "nhl_id": 8480840,
+    "full_name": "Oskar Bäck",
+    "team": "DAL"
+  },
+  {
+    "nhl_id": 8476897,
+    "full_name": "Oskar Sundqvist",
+    "team": "STL"
+  },
+  {
+    "nhl_id": 8483503,
+    "full_name": "Owen Pickering",
+    "team": "PIT"
+  },
+  {
+    "nhl_id": 8482671,
+    "full_name": "Owen Power",
+    "team": "BUF"
+  },
+  {
+    "nhl_id": 8480015,
+    "full_name": "Owen Tippett",
+    "team": "PHI"
+  },
+  {
+    "nhl_id": 8482103,
+    "full_name": "Ozzy Wiesblatt",
+    "team": "NSH"
+  },
+  {
+    "nhl_id": 8480058,
+    "full_name": "P.O Joseph",
+    "team": "VAN"
+  },
+  {
+    "nhl_id": 8484135,
+    "full_name": "Parker Ford",
+    "team": "WPG"
+  },
+  {
+    "nhl_id": 8480448,
+    "full_name": "Parker Kelly",
+    "team": "COL"
+  },
+  {
+    "nhl_id": 8478450,
+    "full_name": "Parker Wotherspoon",
+    "team": "PIT"
+  },
+  {
+    "nhl_id": 8474141,
+    "full_name": "Patrick Kane",
+    "team": "DET"
+  },
+  {
+    "nhl_id": 8479339,
+    "full_name": "Patrik Laine",
+    "team": "MTL"
+  },
+  {
+    "nhl_id": 8481032,
+    "full_name": "Paul Cotter",
+    "team": "NJD"
+  },
+  {
+    "nhl_id": 8477402,
+    "full_name": "Pavel Buchnevich",
+    "team": "STL"
+  },
+  {
+    "nhl_id": 8481604,
+    "full_name": "Pavel Dorofeyev",
+    "team": "VGK"
+  },
+  {
+    "nhl_id": 8483490,
+    "full_name": "Pavel Mintyukov",
+    "team": "ANA"
+  },
+  {
+    "nhl_id": 8478401,
+    "full_name": "Pavel Zacha",
+    "team": "BOS"
+  },
+  {
+    "nhl_id": 8475852,
+    "full_name": "Petr Mrazek",
+    "team": "ANA"
+  },
+  {
+    "nhl_id": 8481522,
+    "full_name": "Peyton Krebs",
+    "team": "BUF"
+  },
+  {
+    "nhl_id": 8481598,
+    "full_name": "Philip Broberg",
+    "team": "STL"
+  },
+  {
+    "nhl_id": 8481577,
+    "full_name": "Philip Tomasino",
+    "team": "PIT"
+  },
+  {
+    "nhl_id": 8475831,
+    "full_name": "Philipp Grubauer",
+    "team": "SEA"
+  },
+  {
+    "nhl_id": 8480798,
+    "full_name": "Philipp Kurashev",
+    "team": "SJS"
+  },
+  {
+    "nhl_id": 8479026,
+    "full_name": "Philippe Myers",
+    "team": "TOR"
+  },
+  {
+    "nhl_id": 8476479,
+    "full_name": "Phillip Danault",
+    "team": "LAK"
+  },
+  {
+    "nhl_id": 8479400,
+    "full_name": "Pierre-Luc Dubois",
+    "team": "WSH"
+  },
+  {
+    "nhl_id": 8480459,
+    "full_name": "Pius Suter",
+    "team": "STL"
+  },
+  {
+    "nhl_id": 8480995,
+    "full_name": "Pontus Holmberg",
+    "team": "TBL"
+  },
+  {
+    "nhl_id": 8481611,
+    "full_name": "Pyotr Kochetkov",
+    "team": "CAR"
+  },
+  {
+    "nhl_id": 8480800,
+    "full_name": "Quinn Hughes",
+    "team": "VAN"
+  },
+  {
+    "nhl_id": 8482124,
+    "full_name": "Quinton Byfield",
+    "team": "LAK"
+  },
+  {
+    "nhl_id": 8476889,
+    "full_name": "Radek Faksa",
+    "team": "DAL"
+  },
+  {
+    "nhl_id": 8475462,
+    "full_name": "Radko Gudas",
+    "team": "ANA"
+  },
+  {
+    "nhl_id": 8478397,
+    "full_name": "Rasmus Andersson",
+    "team": "CGY"
+  },
+  {
+    "nhl_id": 8480839,
+    "full_name": "Rasmus Dahlin",
+    "team": "BUF"
+  },
+  {
+    "nhl_id": 8480873,
+    "full_name": "Rasmus Sandin",
+    "team": "WSH"
+  },
+  {
+    "nhl_id": 8475191,
+    "full_name": "Reilly Smith",
+    "team": "VGK"
+  },
+  {
+    "nhl_id": 8476483,
+    "full_name": "Rickard Rakell",
+    "team": "PIT"
+  },
+  {
+    "nhl_id": 8482092,
+    "full_name": "Ridly Greig",
+    "team": "OTT"
+  },
+  {
+    "nhl_id": 8480023,
+    "full_name": "Robert Thomas",
+    "team": "STL"
+  },
+  {
+    "nhl_id": 8479022,
+    "full_name": "Rodrigo Abols",
+    "team": "PHI"
+  },
+  {
+    "nhl_id": 8474600,
+    "full_name": "Roman Josi",
+    "team": "NSH"
+  },
+  {
+    "nhl_id": 8478449,
+    "full_name": "Roope Hintz",
+    "team": "DAL"
+  },
+  {
+    "nhl_id": 8479525,
+    "full_name": "Ross Colton",
+    "team": "COL"
+  },
+  {
+    "nhl_id": 8477527,
+    "full_name": "Ross Johnston",
+    "team": "ANA"
+  },
+  {
+    "nhl_id": 8477987,
+    "full_name": "Ryan Donato",
+    "team": "CHI"
+  },
+  {
+    "nhl_id": 8483450,
+    "full_name": "Ryan Greene",
+    "team": "CHI"
+  },
+  {
+    "nhl_id": 8477451,
+    "full_name": "Ryan Hartman",
+    "team": "MIN"
+  },
+  {
+    "nhl_id": 8484186,
+    "full_name": "Ryan Leonard",
+    "team": "WSH"
+  },
+  {
+    "nhl_id": 8479324,
+    "full_name": "Ryan Lindgren",
+    "team": "SEA"
+  },
+  {
+    "nhl_id": 8479066,
+    "full_name": "Ryan Lomberg",
+    "team": "CGY"
+  },
+  {
+    "nhl_id": 8474151,
+    "full_name": "Ryan McDonagh",
+    "team": "TBL"
+  },
+  {
+    "nhl_id": 8480802,
+    "full_name": "Ryan McLeod",
+    "team": "BUF"
+  },
+  {
+    "nhl_id": 8476454,
+    "full_name": "Ryan Nugent-Hopkins",
+    "team": "EDM"
+  },
+  {
+    "nhl_id": 8475158,
+    "full_name": "Ryan O'Reilly",
+    "team": "NSH"
+  },
+  {
+    "nhl_id": 8480068,
+    "full_name": "Ryan Poehling",
+    "team": "ANA"
+  },
+  {
+    "nhl_id": 8477506,
+    "full_name": "Ryan Pulock",
+    "team": "NYI"
+  },
+  {
+    "nhl_id": 8471817,
+    "full_name": "Ryan Reaves",
+    "team": "SJS"
+  },
+  {
+    "nhl_id": 8478854,
+    "full_name": "Ryan Shea",
+    "team": "PIT"
+  },
+  {
+    "nhl_id": 8476458,
+    "full_name": "Ryan Strome",
+    "team": "ANA"
+  },
+  {
+    "nhl_id": 8482751,
+    "full_name": "Ryan Winterton",
+    "team": "SEA"
+  },
+  {
+    "nhl_id": 8482858,
+    "full_name": "Ryker Evans",
+    "team": "SEA"
+  },
+  {
+    "nhl_id": 8477935,
+    "full_name": "Sam Bennett",
+    "team": "FLA"
+  },
+  {
+    "nhl_id": 8475842,
+    "full_name": "Sam Carrick",
+    "team": "NYR"
+  },
+  {
+    "nhl_id": 8482118,
+    "full_name": "Sam Colangelo",
+    "team": "ANA"
+  },
+  {
+    "nhl_id": 8484806,
+    "full_name": "Sam Dickinson",
+    "team": "SJS"
+  },
+  {
+    "nhl_id": 8478043,
+    "full_name": "Sam Lafferty",
+    "team": "CHI"
+  },
+  {
+    "nhl_id": 8484258,
+    "full_name": "Sam Malinski",
+    "team": "COL"
+  },
+  {
+    "nhl_id": 8478470,
+    "full_name": "Sam Montembeault",
+    "team": "MTL"
+  },
+  {
+    "nhl_id": 8477933,
+    "full_name": "Sam Reinhart",
+    "team": "FLA"
+  },
+  {
+    "nhl_id": 8483506,
+    "full_name": "Sam Rinzel",
+    "team": "CHI"
+  },
+  {
+    "nhl_id": 8479351,
+    "full_name": "Sam Steel",
+    "team": "DAL"
+  },
+  {
+    "nhl_id": 8478104,
+    "full_name": "Sammy Blais",
+    "team": "TOR"
+  },
+  {
+    "nhl_id": 8481035,
+    "full_name": "Samuel Ersson",
+    "team": "PHI"
+  },
+  {
+    "nhl_id": 8479398,
+    "full_name": "Samuel Girard",
+    "team": "COL"
+  },
+  {
+    "nhl_id": 8482726,
+    "full_name": "Samuel Helenius",
+    "team": "LAK"
+  },
+  {
+    "nhl_id": 8484180,
+    "full_name": "Samuel Honzek",
+    "team": "CGY"
+  },
+  {
+    "nhl_id": 8476872,
+    "full_name": "Scott Laughton",
+    "team": "TOR"
+  },
+  {
+    "nhl_id": 8476429,
+    "full_name": "Scott Mayfield",
+    "team": "NYI"
+  },
+  {
+    "nhl_id": 8475809,
+    "full_name": "Scott Wedgewood",
+    "team": "COL"
+  },
+  {
+    "nhl_id": 8483429,
+    "full_name": "Seamus Casey",
+    "team": "NJD"
+  },
+  {
+    "nhl_id": 8476461,
+    "full_name": "Sean Couturier",
+    "team": "PHI"
+  },
+  {
+    "nhl_id": 8476374,
+    "full_name": "Sean Kuraly",
+    "team": "BOS"
+  },
+  {
+    "nhl_id": 8477497,
+    "full_name": "Sean Monahan",
+    "team": "CBJ"
+  },
+  {
+    "nhl_id": 8480336,
+    "full_name": "Sean Walker",
+    "team": "CAR"
+  },
+  {
+    "nhl_id": 8478427,
+    "full_name": "Sebastian Aho",
+    "team": "CAR"
+  },
+  {
+    "nhl_id": 8473575,
+    "full_name": "Semyon Varlamov",
+    "team": "NYI"
+  },
+  {
+    "nhl_id": 8475683,
+    "full_name": "Sergei Bobrovsky",
+    "team": "FLA"
+  },
+  {
+    "nhl_id": 8482093,
+    "full_name": "Seth Jarvis",
+    "team": "CAR"
+  },
+  {
+    "nhl_id": 8477495,
+    "full_name": "Seth Jones",
+    "team": "FLA"
+  },
+  {
+    "nhl_id": 8482166,
+    "full_name": "Shakir Mukhamadullin",
+    "team": "SJS"
+  },
+  {
+    "nhl_id": 8481596,
+    "full_name": "Shane Pinto",
+    "team": "OTT"
+  },
+  {
+    "nhl_id": 8483524,
+    "full_name": "Shane Wright",
+    "team": "SEA"
+  },
+  {
+    "nhl_id": 8476906,
+    "full_name": "Shayne Gostisbehere",
+    "team": "CAR"
+  },
+  {
+    "nhl_id": 8477447,
+    "full_name": "Shea Theodore",
+    "team": "VGK"
+  },
+  {
+    "nhl_id": 8471675,
+    "full_name": "Sidney Crosby",
+    "team": "PIT"
+  },
+  {
+    "nhl_id": 8481122,
+    "full_name": "Simon Benoit",
+    "team": "TOR"
+  },
+  {
+    "nhl_id": 8482762,
+    "full_name": "Simon Edvinsson",
+    "team": "DET"
+  },
+  {
+    "nhl_id": 8481601,
+    "full_name": "Simon Holmstrom",
+    "team": "NYI"
+  },
+  {
+    "nhl_id": 8483495,
+    "full_name": "Simon Nemec",
+    "team": "NJD"
+  },
+  {
+    "nhl_id": 8477947,
+    "full_name": "Sonny Milano",
+    "team": "WSH"
+  },
+  {
+    "nhl_id": 8481519,
+    "full_name": "Spencer Knight",
+    "team": "CHI"
+  },
+  {
+    "nhl_id": 8478867,
+    "full_name": "Spencer Smallman",
+    "team": "WSH"
+  },
+  {
+    "nhl_id": 8481056,
+    "full_name": "Spencer Stastney",
+    "team": "NSH"
+  },
+  {
+    "nhl_id": 8476474,
+    "full_name": "Stefan Noesen",
+    "team": "NJD"
+  },
+  {
+    "nhl_id": 8478904,
+    "full_name": "Steven Lorentz",
+    "team": "TOR"
+  },
+  {
+    "nhl_id": 8474564,
+    "full_name": "Steven Stamkos",
+    "team": "NSH"
+  },
+  {
+    "nhl_id": 8479973,
+    "full_name": "Stuart Skinner",
+    "team": "EDM"
+  },
+  {
+    "nhl_id": 8479420,
+    "full_name": "Tage Thompson",
+    "team": "BUF"
+  },
+  {
+    "nhl_id": 8479661,
+    "full_name": "Tanner Jeannot",
+    "team": "BOS"
+  },
+  {
+    "nhl_id": 8476871,
+    "full_name": "Tanner Pearson",
+    "team": "WPG"
+  },
+  {
+    "nhl_id": 8475791,
+    "full_name": "Taylor Hall",
+    "team": "CAR"
+  },
+  {
+    "nhl_id": 8479390,
+    "full_name": "Taylor Raddysh",
+    "team": "NYR"
+  },
+  {
+    "nhl_id": 8476927,
+    "full_name": "Teddy Blueger",
+    "team": "VAN"
+  },
+  {
+    "nhl_id": 8476882,
+    "full_name": "Teuvo Teravainen",
+    "team": "CHI"
+  },
+  {
+    "nhl_id": 8477967,
+    "full_name": "Thatcher Demko",
+    "team": "VAN"
+  },
+  {
+    "nhl_id": 8478469,
+    "full_name": "Thomas Chabot",
+    "team": "OTT"
+  },
+  {
+    "nhl_id": 8481581,
+    "full_name": "Thomas Harley",
+    "team": "DAL"
+  },
+  {
+    "nhl_id": 8482116,
+    "full_name": "Tim Stützle",
+    "team": "OTT"
+  },
+  {
+    "nhl_id": 8478414,
+    "full_name": "Timo Meier",
+    "team": "NJD"
+  },
+  {
+    "nhl_id": 8480043,
+    "full_name": "Timothy Liljegren",
+    "team": "SJS"
+  },
+  {
+    "nhl_id": 8481600,
+    "full_name": "Tobias Bjornfot",
+    "team": "FLA"
+  },
+  {
+    "nhl_id": 8484240,
+    "full_name": "Tom Willander",
+    "team": "VAN"
+  },
+  {
+    "nhl_id": 8476880,
+    "full_name": "Tom Wilson",
+    "team": "WSH"
+  },
+  {
+    "nhl_id": 8476881,
+    "full_name": "Tomas Hertl",
+    "team": "VGK"
+  },
+  {
+    "nhl_id": 8478438,
+    "full_name": "Tommy Novak",
+    "team": "PIT"
+  },
+  {
+    "nhl_id": 8477950,
+    "full_name": "Tony DeAngelo",
+    "team": "NYI"
+  },
+  {
+    "nhl_id": 8474612,
+    "full_name": "Travis Hamonic",
+    "team": "DET"
+  },
+  {
+    "nhl_id": 8478439,
+    "full_name": "Travis Konecny",
+    "team": "PHI"
+  },
+  {
+    "nhl_id": 8477948,
+    "full_name": "Travis Sanheim",
+    "team": "PHI"
+  },
+  {
+    "nhl_id": 8479365,
+    "full_name": "Trent Frederic",
+    "team": "EDM"
+  },
+  {
+    "nhl_id": 8479675,
+    "full_name": "Trevor Moore",
+    "team": "LAK"
+  },
+  {
+    "nhl_id": 8481533,
+    "full_name": "Trevor Zegras",
+    "team": "PHI"
+  },
+  {
+    "nhl_id": 8477845,
+    "full_name": "Trevor van Riemsdyk",
+    "team": "WSH"
+  },
+  {
+    "nhl_id": 8477465,
+    "full_name": "Tristan Jarry",
+    "team": "PIT"
+  },
+  {
+    "nhl_id": 8483039,
+    "full_name": "Tristen Nielsen",
+    "team": "COL"
+  },
+  {
+    "nhl_id": 8479442,
+    "full_name": "Troy Stecher",
+    "team": "EDM"
+  },
+  {
+    "nhl_id": 8478873,
+    "full_name": "Troy Terry",
+    "team": "ANA"
+  },
+  {
+    "nhl_id": 8480848,
+    "full_name": "Ty Dellandrea",
+    "team": "SJS"
+  },
+  {
+    "nhl_id": 8480834,
+    "full_name": "Ty Emberson",
+    "team": "EDM"
+  },
+  {
+    "nhl_id": 8481789,
+    "full_name": "Tye Kartye",
+    "team": "SEA"
+  },
+  {
+    "nhl_id": 8477479,
+    "full_name": "Tyler Bertuzzi",
+    "team": "CHI"
+  },
+  {
+    "nhl_id": 8482095,
+    "full_name": "Tyler Kleven",
+    "team": "OTT"
+  },
+  {
+    "nhl_id": 8474574,
+    "full_name": "Tyler Myers",
+    "team": "VAN"
+  },
+  {
+    "nhl_id": 8475752,
+    "full_name": "Tyler Pitlick",
+    "team": "MIN"
+  },
+  {
+    "nhl_id": 8475794,
+    "full_name": "Tyler Seguin",
+    "team": "DAL"
+  },
+  {
+    "nhl_id": 8475726,
+    "full_name": "Tyler Toffoli",
+    "team": "SJS"
+  },
+  {
+    "nhl_id": 8481006,
+    "full_name": "Tyler Tucker",
+    "team": "STL"
+  },
+  {
+    "nhl_id": 8482159,
+    "full_name": "Tyson Foerster",
+    "team": "PHI"
+  },
+  {
+    "nhl_id": 8479370,
+    "full_name": "Tyson Jost",
+    "team": "NSH"
+  },
+  {
+    "nhl_id": 8482896,
+    "full_name": "Tyson Kozak",
+    "team": "BUF"
+  },
+  {
+    "nhl_id": 8480045,
+    "full_name": "Ukko-Pekka Luukkonen",
+    "team": "BUF"
+  },
+  {
+    "nhl_id": 8480001,
+    "full_name": "Urho Vaakanainen",
+    "team": "NYR"
+  },
+  {
+    "nhl_id": 8484304,
+    "full_name": "Uvis Balinskis",
+    "team": "FLA"
+  },
+  {
+    "nhl_id": 8477501,
+    "full_name": "Valeri Nichushkin",
+    "team": "COL"
+  },
+  {
+    "nhl_id": 8481617,
+    "full_name": "Vasily Podkolzin",
+    "team": "EDM"
+  },
+  {
+    "nhl_id": 8475167,
+    "full_name": "Victor Hedman",
+    "team": "TBL"
+  },
+  {
+    "nhl_id": 8483768,
+    "full_name": "Victor Mancini",
+    "team": "VAN"
+  },
+  {
+    "nhl_id": 8478109,
+    "full_name": "Victor Olofsson",
+    "team": "COL"
+  },
+  {
+    "nhl_id": 8478042,
+    "full_name": "Viktor Arvidsson",
+    "team": "BOS"
+  },
+  {
+    "nhl_id": 8482758,
+    "full_name": "Ville Koivunen",
+    "team": "PIT"
+  },
+  {
+    "nhl_id": 8478407,
+    "full_name": "Vince Dunn",
+    "team": "SEA"
+  },
+  {
+    "nhl_id": 8479576,
+    "full_name": "Vincent Desharnais",
+    "team": "SJS"
+  },
+  {
+    "nhl_id": 8482861,
+    "full_name": "Vincent Iorio",
+    "team": "SJS"
+  },
+  {
+    "nhl_id": 8476389,
+    "full_name": "Vincent Trocheck",
+    "team": "NYR"
+  },
+  {
+    "nhl_id": 8476994,
+    "full_name": "Vinnie Hinostroza",
+    "team": "MIN"
+  },
+  {
+    "nhl_id": 8477970,
+    "full_name": "Vitek Vanecek",
+    "team": "UTA"
+  },
+  {
+    "nhl_id": 8475765,
+    "full_name": "Vladimir Tarasenko",
+    "team": "MIN"
+  },
+  {
+    "nhl_id": 8478882,
+    "full_name": "Vladislav Gavrikov",
+    "team": "NYR"
+  },
+  {
+    "nhl_id": 8476480,
+    "full_name": "Vladislav Namestnikov",
+    "team": "WPG"
+  },
+  {
+    "nhl_id": 8477998,
+    "full_name": "Warren Foegele",
+    "team": "LAK"
+  },
+  {
+    "nhl_id": 8478840,
+    "full_name": "Will Borgen",
+    "team": "NYR"
+  },
+  {
+    "nhl_id": 8482157,
+    "full_name": "Will Cuylle",
+    "team": "NYR"
+  },
+  {
+    "nhl_id": 8484227,
+    "full_name": "Will Smith",
+    "team": "SJS"
+  },
+  {
+    "nhl_id": 8477478,
+    "full_name": "William Carrier",
+    "team": "CAR"
+  },
+  {
+    "nhl_id": 8482667,
+    "full_name": "William Eklund",
+    "team": "SJS"
+  },
+  {
+    "nhl_id": 8476448,
+    "full_name": "William Karlsson",
+    "team": "VGK"
+  },
+  {
+    "nhl_id": 8477939,
+    "full_name": "William Nylander",
+    "team": "TOR"
+  },
+  {
+    "nhl_id": 8482740,
+    "full_name": "Wyatt Johnston",
+    "team": "DAL"
+  },
+  {
+    "nhl_id": 8482176,
+    "full_name": "Wyatt Kaiser",
+    "team": "CHI"
+  },
+  {
+    "nhl_id": 8478508,
+    "full_name": "Yakov Trenin",
+    "team": "MIN"
+  },
+  {
+    "nhl_id": 8476826,
+    "full_name": "Yanni Gourde",
+    "team": "TBL"
+  },
+  {
+    "nhl_id": 8482137,
+    "full_name": "Yaroslav Askarov",
+    "team": "SJS"
+  },
+  {
+    "nhl_id": 8482475,
+    "full_name": "Yegor Chinakhov",
+    "team": "CBJ"
+  },
+  {
+    "nhl_id": 8481068,
+    "full_name": "Yegor Sharangovich",
+    "team": "CGY"
+  },
+  {
+    "nhl_id": 8484145,
+    "full_name": "Zach Benson",
+    "team": "BUF"
+  },
+  {
+    "nhl_id": 8474567,
+    "full_name": "Zach Bogosian",
+    "team": "MIN"
+  },
+  {
+    "nhl_id": 8475786,
+    "full_name": "Zach Hyman",
+    "team": "EDM"
+  },
+  {
+    "nhl_id": 8478460,
+    "full_name": "Zach Werenski",
+    "team": "CBJ"
+  },
+  {
+    "nhl_id": 8480727,
+    "full_name": "Zach Whitecloud",
+    "team": "VGK"
+  },
+  {
+    "nhl_id": 8479944,
+    "full_name": "Zachary Aston-Reese",
+    "team": "CBJ"
+  },
+  {
+    "nhl_id": 8482737,
+    "full_name": "Zack Bolduc",
+    "team": "MTL"
+  },
+  {
+    "nhl_id": 8479772,
+    "full_name": "Zack MacEwen",
+    "team": "NJD"
+  },
+  {
+    "nhl_id": 8482947,
+    "full_name": "Zakhar Bardakov",
+    "team": "COL"
+  },
+  {
+    "nhl_id": 8484768,
+    "full_name": "Zayne Parekh",
+    "team": "CGY"
+  },
+  {
+    "nhl_id": 8484798,
+    "full_name": "Zeev Buium",
+    "team": "MIN"
+  },
+  {
+    "nhl_id": 8476878,
+    "full_name": "Zemgus Girgensons",
+    "team": "TBL"
+  }
+]

@@ -1,0 +1,33 @@
+teamAbbrev,teamName,teamCommonName,teamLogo,conferenceName,divisionName,placeName,wins,losses,otLosses,points,goalFor,goalAgainst,goalDifferential
+ANA,Anaheim Ducks,Ducks,https://assets.nhle.com/logos/nhl/svg/ANA_light.svg,Western,Pacific,Anaheim,7,3,1,15,41,34,7
+BOS,Boston Bruins,Bruins,https://assets.nhle.com/logos/nhl/svg/BOS_light.svg?season=20252026,Eastern,Atlantic,Boston,7,7,0,14,45,48,-3
+BUF,Buffalo Sabres,Sabres,https://assets.nhle.com/logos/nhl/svg/BUF_light.svg,Eastern,Atlantic,Buffalo,5,4,3,13,37,38,-1
+CAR,Carolina Hurricanes,Hurricanes,https://assets.nhle.com/logos/nhl/svg/CAR_light.svg,Eastern,Metropolitan,Carolina,7,4,0,14,41,32,9
+CBJ,Columbus Blue Jackets,Blue Jackets,https://assets.nhle.com/logos/nhl/svg/CBJ_light.svg,Eastern,Metropolitan,Columbus,7,5,0,14,40,36,4
+CGY,Calgary Flames,Flames,https://assets.nhle.com/logos/nhl/svg/CGY_light.svg,Western,Pacific,Calgary,3,9,2,8,31,48,-17
+CHI,Chicago Blackhawks,Blackhawks,https://assets.nhle.com/logos/nhl/svg/CHI_light.svg?season=20252026,Western,Central,Chicago,5,5,3,13,39,38,1
+COL,Colorado Avalanche,Avalanche,https://assets.nhle.com/logos/nhl/svg/COL_light.svg,Western,Central,Colorado,7,1,5,19,47,35,12
+DAL,Dallas Stars,Stars,https://assets.nhle.com/logos/nhl/svg/DAL_light.svg,Western,Central,Dallas,6,3,3,15,33,36,-3
+DET,Detroit Red Wings,Red Wings,https://assets.nhle.com/logos/nhl/svg/DET_light.svg?season=20252026,Eastern,Atlantic,Detroit,9,4,0,18,44,41,3
+EDM,Edmonton Oilers,Oilers,https://assets.nhle.com/logos/nhl/svg/EDM_light.svg,Western,Pacific,Edmonton,6,5,3,15,43,44,-1
+FLA,Florida Panthers,Panthers,https://assets.nhle.com/logos/nhl/svg/FLA_light.svg,Eastern,Atlantic,Florida,6,5,1,13,31,34,-3
+LAK,Los Angeles Kings,Kings,https://assets.nhle.com/logos/nhl/svg/LAK_light.svg,Western,Pacific,Los Angeles,5,4,4,14,37,44,-7
+MIN,Minnesota Wild,Wild,https://assets.nhle.com/logos/nhl/svg/MIN_light.svg,Western,Central,Minnesota,4,6,3,11,37,49,-12
+MTL,Montréal Canadiens,Canadiens,https://assets.nhle.com/logos/nhl/svg/MTL_light.svg,Eastern,Atlantic,Montréal,9,3,0,18,44,36,8
+NJD,New Jersey Devils,Devils,https://assets.nhle.com/logos/nhl/svg/NJD_light.svg,Eastern,Metropolitan,New Jersey,9,4,0,18,46,40,6
+NSH,Nashville Predators,Predators,https://assets.nhle.com/logos/nhl/svg/NSH_light.svg,Western,Central,Nashville,5,6,3,13,37,48,-11
+NYI,New York Islanders,Islanders,https://assets.nhle.com/logos/nhl/svg/NYI_light.svg,Eastern,Metropolitan,NY Islanders,6,5,1,13,40,42,-2
+NYR,New York Rangers,Rangers,https://assets.nhle.com/logos/nhl/svg/NYR_light.svg,Eastern,Metropolitan,NY Rangers,6,5,2,14,31,31,0
+OTT,Ottawa Senators,Senators,https://assets.nhle.com/logos/nhl/svg/OTT_light.svg,Eastern,Atlantic,Ottawa,6,5,2,14,48,51,-3
+PHI,Philadelphia Flyers,Flyers,https://assets.nhle.com/logos/nhl/svg/PHI_light.svg,Eastern,Metropolitan,Philadelphia,6,5,1,13,33,31,2
+PIT,Pittsburgh Penguins,Penguins,https://assets.nhle.com/logos/nhl/svg/PIT_light.svg,Eastern,Metropolitan,Pittsburgh,8,4,2,18,49,40,9
+SEA,Seattle Kraken,Kraken,https://assets.nhle.com/logos/nhl/svg/SEA_light.svg,Western,Pacific,Seattle,6,2,4,16,33,33,0
+SJS,San Jose Sharks,Sharks,https://assets.nhle.com/logos/nhl/svg/SJS_light.svg,Western,Pacific,San Jose,4,6,3,11,42,53,-11
+STL,St. Louis Blues,Blues,https://assets.nhle.com/logos/nhl/svg/STL_light.svg?season=20252026,Western,Central,St. Louis,4,7,2,10,37,53,-16
+TBL,Tampa Bay Lightning,Lightning,https://assets.nhle.com/logos/nhl/svg/TBL_light.svg,Eastern,Atlantic,Tampa Bay,6,4,2,14,35,33,2
+TOR,Toronto Maple Leafs,Maple Leafs,https://assets.nhle.com/logos/nhl/svg/TOR_light.svg,Eastern,Atlantic,Toronto,7,5,1,15,47,47,0
+UTA,Utah Mammoth,Mammoth,https://assets.nhle.com/logos/nhl/svg/UTA_light.svg?season=20252026,Western,Central,Utah,8,4,0,16,42,34,8
+VAN,Vancouver Canucks,Canucks,https://assets.nhle.com/logos/nhl/svg/VAN_light.svg,Western,Pacific,Vancouver,7,7,0,14,40,45,-5
+VGK,Vegas Golden Knights,Golden Knights,https://assets.nhle.com/logos/nhl/svg/VGK_light.svg,Western,Pacific,Vegas,6,2,3,15,39,32,7
+WPG,Winnipeg Jets,Jets,https://assets.nhle.com/logos/nhl/svg/WPG_light.svg,Western,Central,Winnipeg,9,3,0,18,45,30,15
+WSH,Washington Capitals,Capitals,https://assets.nhle.com/logos/nhl/svg/WSH_secondary_light.svg,Eastern,Metropolitan,Washington,6,5,1,13,31,29,2

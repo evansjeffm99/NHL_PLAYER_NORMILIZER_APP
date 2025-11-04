@@ -1,0 +1,130 @@
+[
+  {
+    "teamAbbrev": "ANA",
+    "teamName": "Anaheim Ducks"
+  },
+  {
+    "teamAbbrev": "BOS",
+    "teamName": "Boston Bruins"
+  },
+  {
+    "teamAbbrev": "BUF",
+    "teamName": "Buffalo Sabres"
+  },
+  {
+    "teamAbbrev": "CAR",
+    "teamName": "Carolina Hurricanes"
+  },
+  {
+    "teamAbbrev": "CBJ",
+    "teamName": "Columbus Blue Jackets"
+  },
+  {
+    "teamAbbrev": "CGY",
+    "teamName": "Calgary Flames"
+  },
+  {
+    "teamAbbrev": "CHI",
+    "teamName": "Chicago Blackhawks"
+  },
+  {
+    "teamAbbrev": "COL",
+    "teamName": "Colorado Avalanche"
+  },
+  {
+    "teamAbbrev": "DAL",
+    "teamName": "Dallas Stars"
+  },
+  {
+    "teamAbbrev": "DET",
+    "teamName": "Detroit Red Wings"
+  },
+  {
+    "teamAbbrev": "EDM",
+    "teamName": "Edmonton Oilers"
+  },
+  {
+    "teamAbbrev": "FLA",
+    "teamName": "Florida Panthers"
+  },
+  {
+    "teamAbbrev": "LAK",
+    "teamName": "Los Angeles Kings"
+  },
+  {
+    "teamAbbrev": "MIN",
+    "teamName": "Minnesota Wild"
+  },
+  {
+    "teamAbbrev": "MTL",
+    "teamName": "Montréal Canadiens"
+  },
+  {
+    "teamAbbrev": "NJD",
+    "teamName": "New Jersey Devils"
+  },
+  {
+    "teamAbbrev": "NSH",
+    "teamName": "Nashville Predators"
+  },
+  {
+    "teamAbbrev": "NYI",
+    "teamName": "New York Islanders"
+  },
+  {
+    "teamAbbrev": "NYR",
+    "teamName": "New York Rangers"
+  },
+  {
+    "teamAbbrev": "OTT",
+    "teamName": "Ottawa Senators"
+  },
+  {
+    "teamAbbrev": "PHI",
+    "teamName": "Philadelphia Flyers"
+  },
+  {
+    "teamAbbrev": "PIT",
+    "teamName": "Pittsburgh Penguins"
+  },
+  {
+    "teamAbbrev": "SEA",
+    "teamName": "Seattle Kraken"
+  },
+  {
+    "teamAbbrev": "SJS",
+    "teamName": "San Jose Sharks"
+  },
+  {
+    "teamAbbrev": "STL",
+    "teamName": "St. Louis Blues"
+  },
+  {
+    "teamAbbrev": "TBL",
+    "teamName": "Tampa Bay Lightning"
+  },
+  {
+    "teamAbbrev": "TOR",
+    "teamName": "Toronto Maple Leafs"
+  },
+  {
+    "teamAbbrev": "UTA",
+    "teamName": "Utah Mammoth"
+  },
+  {
+    "teamAbbrev": "VAN",
+    "teamName": "Vancouver Canucks"
+  },
+  {
+    "teamAbbrev": "VGK",
+    "teamName": "Vegas Golden Knights"
+  },
+  {
+    "teamAbbrev": "WPG",
+    "teamName": "Winnipeg Jets"
+  },
+  {
+    "teamAbbrev": "WSH",
+    "teamName": "Washington Capitals"
+  }
+]
